@@ -1,10 +1,10 @@
 {
   "fuente": "wallapop",
   "generado_por": "raspberry",
-  "ultima_ejecucion": "2026-11-29T13:09:30+00:00",
+  "ultima_ejecucion": "2026-11-29T15:09:34+00:00",
   "estado": "ok",
   "errores": [],
-  "anuncios_revisados": 834,
+  "anuncios_revisados": 833,
   "nuevos_o_rebajados_en_esta_ejecucion": 0,
   "candidatos": [
     {
@@ -39,7 +39,7 @@
       ],
       "modelo": "corolla",
       "detectado": "2026-11-29T07:07:33+00:00",
-      "ultima_vez_visto": "2026-11-29T13:07:46+00:00",
+      "ultima_vez_visto": "2026-11-29T15:07:44+00:00",
       "alerta_instantanea": false
     },
     {
@@ -72,7 +72,7 @@
       ],
       "modelo": "corolla",
       "detectado": "2026-11-28T07:07:39+00:00",
-      "ultima_vez_visto": "2026-11-29T13:07:46+00:00",
+      "ultima_vez_visto": "2026-11-29T15:07:44+00:00",
       "alerta_instantanea": false
     },
     {
@@ -104,7 +104,7 @@
       ],
       "modelo": "corolla",
       "detectado": "2026-11-24T21:07:47+00:00",
-      "ultima_vez_visto": "2026-11-29T13:07:49+00:00",
+      "ultima_vez_visto": "2026-11-29T15:07:51+00:00",
       "alerta_instantanea": false
     },
     {
@@ -136,7 +136,7 @@
       ],
       "modelo": "avensis",
       "detectado": "2026-11-24T15:08:42+00:00",
-      "ultima_vez_visto": "2026-11-29T13:08:50+00:00",
+      "ultima_vez_visto": "2026-11-29T15:08:50+00:00",
       "alerta_instantanea": false
     },
     {
@@ -202,7 +202,7 @@
       ],
       "modelo": "i30",
       "detectado": "2026-11-20T17:07:21+00:00",
-      "ultima_vez_visto": "2026-11-29T13:07:26+00:00",
+      "ultima_vez_visto": "2026-11-29T15:07:27+00:00",
       "rebajado_desde": 2600.0,
       "alerta_instantanea": false
     },
@@ -236,7 +236,7 @@
       ],
       "modelo": "avensis",
       "detectado": "2026-11-19T19:08:39+00:00",
-      "ultima_vez_visto": "2026-11-29T13:08:50+00:00",
+      "ultima_vez_visto": "2026-11-29T15:08:50+00:00",
       "rebajado_desde": 1900.0,
       "alerta_instantanea": false
     },
@@ -269,7 +269,7 @@
       ],
       "modelo": "accord",
       "detectado": "2026-11-13T21:08:13+00:00",
-      "ultima_vez_visto": "2026-11-29T13:08:23+00:00",
+      "ultima_vez_visto": "2026-11-29T15:08:23+00:00",
       "alerta_instantanea": false
     },
     {
@@ -303,7 +303,7 @@
       ],
       "modelo": "ceed",
       "detectado": "2026-11-12T19:07:35+00:00",
-      "ultima_vez_visto": "2026-11-29T13:07:33+00:00",
+      "ultima_vez_visto": "2026-11-29T15:07:33+00:00",
       "alerta_instantanea": false
     },
     {
@@ -333,39 +333,7 @@
       "avisos": [],
       "modelo": "yaris",
       "detectado": "2026-11-09T15:09:30+00:00",
-      "ultima_vez_visto": "2026-11-29T13:09:25+00:00",
-      "alerta_instantanea": false
-    },
-    {
-      "id": "wzyrkd9mr565",
-      "titulo": "Toyota Yaris 2007",
-      "version": "1.3 VVT-i 87 Yaris 5p",
-      "marca_modelo": "Toyota Yaris",
-      "descripcion": "Toyota yaris 2007 \nMecanica al dia \nAmortiguadores nuevo \nFreno nuevo\nServicio al dia aceite recien cambiado \nCorrea y rodillos nuevo\nNeumático nuevo \ndetalles de pintura",
-      "precio": 2800.0,
-      "anio": 2007,
-      "km": null,
-      "km_en_miles": false,
-      "combustible": "gasolina",
-      "cambio": "manual",
-      "ciudad": "Madrid",
-      "provincia": "Madrid",
-      "codigo_postal": "28014",
-      "pais": "ES",
-      "distancia_km": 2,
-      "url": "https://es.wallapop.com/item/toyota-yaris-2007-1305703444",
-      "foto": "https://cdn.wallapop.com/images/10420/ll/dr/__/c10420p1305703444/i6751949794.jpg?pictureSize=W640",
-      "publicado": "2026-09-25T11:58:13+00:00",
-      "reservado": false,
-      "coste_traslado": 0,
-      "precio_efectivo": 2800.0,
-      "motor_confirmado": true,
-      "avisos": [
-        "km sin confirmar"
-      ],
-      "modelo": "yaris",
-      "detectado": "2026-11-08T16:42:10+00:00",
-      "ultima_vez_visto": "2026-11-25T15:09:15+00:00",
+      "ultima_vez_visto": "2026-11-29T15:09:28+00:00",
       "alerta_instantanea": false
     },
     {
@@ -399,7 +367,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-11-08T16:40:52+00:00",
-      "ultima_vez_visto": "2026-11-29T13:08:10+00:00",
+      "ultima_vez_visto": "2026-11-29T15:08:13+00:00",
       "alerta_instantanea": false
     },
     {
@@ -431,7 +399,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-11-08T16:40:46+00:00",
-      "ultima_vez_visto": "2026-11-29T13:08:10+00:00",
+      "ultima_vez_visto": "2026-11-29T15:08:13+00:00",
       "alerta_instantanea": false
     },
     {
@@ -498,7 +466,7 @@
       ],
       "modelo": "corolla",
       "detectado": "2026-11-08T16:40:29+00:00",
-      "ultima_vez_visto": "2026-11-29T13:07:55+00:00",
+      "ultima_vez_visto": "2026-11-29T15:07:58+00:00",
       "alerta_instantanea": false
     },
     {
@@ -530,7 +498,7 @@
       ],
       "modelo": "ceed",
       "detectado": "2026-11-08T16:40:16+00:00",
-      "ultima_vez_visto": "2026-11-29T13:07:33+00:00",
+      "ultima_vez_visto": "2026-11-29T15:07:33+00:00",
       "alerta_instantanea": false
     },
     {
@@ -565,7 +533,7 @@
       ],
       "modelo": "civic",
       "detectado": "2026-11-08T16:39:58+00:00",
-      "ultima_vez_visto": "2026-11-29T13:07:13+00:00",
+      "ultima_vez_visto": "2026-11-29T15:07:15+00:00",
       "alerta_instantanea": false
     }
   ]
