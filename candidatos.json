@@ -1,10 +1,10 @@
 {
   "fuente": "wallapop",
   "generado_por": "raspberry",
-  "ultima_ejecucion": "2026-11-30T13:09:32+00:00",
+  "ultima_ejecucion": "2026-11-30T15:09:14+00:00",
   "estado": "ok",
   "errores": [],
-  "anuncios_revisados": 832,
+  "anuncios_revisados": 836,
   "nuevos_o_rebajados_en_esta_ejecucion": 0,
   "candidatos": [
     {
@@ -36,7 +36,7 @@
       ],
       "modelo": "accord",
       "detectado": "2026-11-30T11:08:19+00:00",
-      "ultima_vez_visto": "2026-11-30T13:08:22+00:00",
+      "ultima_vez_visto": "2026-11-30T15:08:13+00:00",
       "alerta_instantanea": false
     },
     {
@@ -71,7 +71,7 @@
       ],
       "modelo": "corolla",
       "detectado": "2026-11-29T07:07:33+00:00",
-      "ultima_vez_visto": "2026-11-30T13:07:37+00:00",
+      "ultima_vez_visto": "2026-11-30T15:07:32+00:00",
       "alerta_instantanea": false
     },
     {
@@ -104,7 +104,7 @@
       ],
       "modelo": "corolla",
       "detectado": "2026-11-28T07:07:39+00:00",
-      "ultima_vez_visto": "2026-11-30T13:07:37+00:00",
+      "ultima_vez_visto": "2026-11-30T15:07:32+00:00",
       "alerta_instantanea": false
     },
     {
@@ -136,7 +136,7 @@
       ],
       "modelo": "corolla",
       "detectado": "2026-11-24T21:07:47+00:00",
-      "ultima_vez_visto": "2026-11-30T13:07:43+00:00",
+      "ultima_vez_visto": "2026-11-30T15:07:36+00:00",
       "alerta_instantanea": false
     },
     {
@@ -168,41 +168,7 @@
       ],
       "modelo": "avensis",
       "detectado": "2026-11-24T15:08:42+00:00",
-      "ultima_vez_visto": "2026-11-30T13:08:46+00:00",
-      "alerta_instantanea": false
-    },
-    {
-      "id": "pzpkl32xm5j3",
-      "titulo": "Hyundai i30 2008",
-      "version": "1.6 122 Style 5p",
-      "marca_modelo": "Hyundai i30",
-      "descripcion": "El coche se encuentra en perfecto estado salvo el frontal debido al golpe, el interior esta como nuevo, muy cuidado, el motor funciona perfectamente",
-      "precio": 1500.0,
-      "anio": 2008,
-      "km": null,
-      "km_en_miles": false,
-      "combustible": "gasolina",
-      "cambio": "manual",
-      "ciudad": "Las Esperanzas",
-      "provincia": "Murcia",
-      "codigo_postal": "30740",
-      "pais": "ES",
-      "distancia_km": 381,
-      "url": "https://es.wallapop.com/item/hyundai-i30-2008-1325853850",
-      "foto": "https://cdn.wallapop.com/images/10420/lx/dn/__/c10420p1325853850/i6874766157.jpg?pictureSize=W640",
-      "publicado": "2026-11-18T21:22:56+00:00",
-      "reservado": false,
-      "coste_traslado": 84,
-      "precio_efectivo": 1584.0,
-      "motor_confirmado": true,
-      "avisos": [
-        "lejos: 381 km, traslado aprox. 84 €; pide revisión en un taller de la zona antes de viajar",
-        "km sin confirmar"
-      ],
-      "modelo": "i30",
-      "detectado": "2026-11-24T15:07:24+00:00",
-      "ultima_vez_visto": "2026-11-26T15:07:23+00:00",
-      "rebajado_desde": 2000.0,
+      "ultima_vez_visto": "2026-11-30T15:08:39+00:00",
       "alerta_instantanea": false
     },
     {
@@ -234,7 +200,7 @@
       ],
       "modelo": "i30",
       "detectado": "2026-11-20T17:07:21+00:00",
-      "ultima_vez_visto": "2026-11-30T13:07:23+00:00",
+      "ultima_vez_visto": "2026-11-30T15:07:19+00:00",
       "rebajado_desde": 2600.0,
       "alerta_instantanea": false
     },
@@ -268,7 +234,7 @@
       ],
       "modelo": "avensis",
       "detectado": "2026-11-19T19:08:39+00:00",
-      "ultima_vez_visto": "2026-11-30T13:08:45+00:00",
+      "ultima_vez_visto": "2026-11-30T15:08:39+00:00",
       "rebajado_desde": 1900.0,
       "alerta_instantanea": false
     },
@@ -301,7 +267,7 @@
       ],
       "modelo": "accord",
       "detectado": "2026-11-13T21:08:13+00:00",
-      "ultima_vez_visto": "2026-11-30T13:08:22+00:00",
+      "ultima_vez_visto": "2026-11-30T15:08:13+00:00",
       "alerta_instantanea": false
     },
     {
@@ -335,7 +301,7 @@
       ],
       "modelo": "ceed",
       "detectado": "2026-11-12T19:07:35+00:00",
-      "ultima_vez_visto": "2026-11-30T13:07:29+00:00",
+      "ultima_vez_visto": "2026-11-30T15:07:23+00:00",
       "alerta_instantanea": false
     },
     {
@@ -365,7 +331,7 @@
       "avisos": [],
       "modelo": "yaris",
       "detectado": "2026-11-09T15:09:30+00:00",
-      "ultima_vez_visto": "2026-11-30T13:09:26+00:00",
+      "ultima_vez_visto": "2026-11-30T15:09:07+00:00",
       "alerta_instantanea": false
     },
     {
@@ -399,7 +365,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-11-08T16:40:52+00:00",
-      "ultima_vez_visto": "2026-11-30T13:08:08+00:00",
+      "ultima_vez_visto": "2026-11-30T15:07:56+00:00",
       "alerta_instantanea": false
     },
     {
@@ -431,7 +397,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-11-08T16:40:46+00:00",
-      "ultima_vez_visto": "2026-11-30T13:08:08+00:00",
+      "ultima_vez_visto": "2026-11-30T15:07:56+00:00",
       "alerta_instantanea": false
     },
     {
@@ -498,7 +464,7 @@
       ],
       "modelo": "corolla",
       "detectado": "2026-11-08T16:40:29+00:00",
-      "ultima_vez_visto": "2026-11-30T13:07:49+00:00",
+      "ultima_vez_visto": "2026-11-30T15:07:41+00:00",
       "alerta_instantanea": false
     },
     {
@@ -530,7 +496,7 @@
       ],
       "modelo": "ceed",
       "detectado": "2026-11-08T16:40:16+00:00",
-      "ultima_vez_visto": "2026-11-30T13:07:29+00:00",
+      "ultima_vez_visto": "2026-11-30T15:07:27+00:00",
       "alerta_instantanea": false
     },
     {
@@ -565,7 +531,7 @@
       ],
       "modelo": "civic",
       "detectado": "2026-11-08T16:39:58+00:00",
-      "ultima_vez_visto": "2026-11-30T13:07:12+00:00",
+      "ultima_vez_visto": "2026-11-30T15:07:10+00:00",
       "alerta_instantanea": false
     }
   ]
