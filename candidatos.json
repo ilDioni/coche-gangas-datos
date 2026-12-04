@@ -1,10 +1,10 @@
 {
   "fuente": "wallapop",
   "generado_por": "raspberry",
-  "ultima_ejecucion": "2026-12-04T19:09:32+00:00",
+  "ultima_ejecucion": "2026-12-04T21:09:20+00:00",
   "estado": "ok",
   "errores": [],
-  "anuncios_revisados": 835,
+  "anuncios_revisados": 833,
   "nuevos_o_rebajados_en_esta_ejecucion": 0,
   "candidatos": [
     {
@@ -68,7 +68,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-12-01T21:08:00+00:00",
-      "ultima_vez_visto": "2026-12-04T19:08:02+00:00",
+      "ultima_vez_visto": "2026-12-04T21:08:00+00:00",
       "alerta_instantanea": false
     },
     {
@@ -100,7 +100,7 @@
       ],
       "modelo": "ceed",
       "detectado": "2026-12-01T07:07:36+00:00",
-      "ultima_vez_visto": "2026-12-04T19:07:35+00:00",
+      "ultima_vez_visto": "2026-12-04T21:07:34+00:00",
       "rebajado_desde": 1900.0,
       "alerta_instantanea": false
     },
@@ -201,7 +201,7 @@
       ],
       "modelo": "corolla",
       "detectado": "2026-11-28T07:07:39+00:00",
-      "ultima_vez_visto": "2026-12-04T19:07:42+00:00",
+      "ultima_vez_visto": "2026-12-04T21:07:38+00:00",
       "alerta_instantanea": false
     },
     {
@@ -233,7 +233,7 @@
       ],
       "modelo": "corolla",
       "detectado": "2026-11-24T21:07:47+00:00",
-      "ultima_vez_visto": "2026-12-04T19:07:47+00:00",
+      "ultima_vez_visto": "2026-12-04T21:07:44+00:00",
       "alerta_instantanea": false
     },
     {
@@ -265,7 +265,7 @@
       ],
       "modelo": "avensis",
       "detectado": "2026-11-24T15:08:42+00:00",
-      "ultima_vez_visto": "2026-12-04T19:08:48+00:00",
+      "ultima_vez_visto": "2026-12-04T21:08:41+00:00",
       "alerta_instantanea": false
     },
     {
@@ -297,7 +297,7 @@
       ],
       "modelo": "i30",
       "detectado": "2026-11-20T17:07:21+00:00",
-      "ultima_vez_visto": "2026-12-04T19:07:25+00:00",
+      "ultima_vez_visto": "2026-12-04T21:07:24+00:00",
       "rebajado_desde": 2600.0,
       "alerta_instantanea": false
     },
@@ -331,7 +331,7 @@
       ],
       "modelo": "avensis",
       "detectado": "2026-11-19T19:08:39+00:00",
-      "ultima_vez_visto": "2026-12-04T19:08:48+00:00",
+      "ultima_vez_visto": "2026-12-04T21:08:41+00:00",
       "rebajado_desde": 1900.0,
       "alerta_instantanea": false
     },
@@ -398,7 +398,7 @@
       ],
       "modelo": "ceed",
       "detectado": "2026-11-12T19:07:35+00:00",
-      "ultima_vez_visto": "2026-12-04T19:07:29+00:00",
+      "ultima_vez_visto": "2026-12-04T21:07:29+00:00",
       "alerta_instantanea": false
     },
     {
@@ -428,7 +428,7 @@
       "avisos": [],
       "modelo": "yaris",
       "detectado": "2026-11-09T15:09:30+00:00",
-      "ultima_vez_visto": "2026-12-04T19:09:28+00:00",
+      "ultima_vez_visto": "2026-12-04T21:09:16+00:00",
       "alerta_instantanea": false
     },
     {
@@ -462,7 +462,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-11-08T16:40:52+00:00",
-      "ultima_vez_visto": "2026-12-04T19:08:06+00:00",
+      "ultima_vez_visto": "2026-12-04T21:08:04+00:00",
       "alerta_instantanea": false
     },
     {
@@ -494,7 +494,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-11-08T16:40:46+00:00",
-      "ultima_vez_visto": "2026-12-04T19:08:06+00:00",
+      "ultima_vez_visto": "2026-12-04T21:08:04+00:00",
       "alerta_instantanea": false
     },
     {
@@ -526,7 +526,7 @@
       ],
       "modelo": "corolla",
       "detectado": "2026-11-08T16:40:29+00:00",
-      "ultima_vez_visto": "2026-12-04T19:07:54+00:00",
+      "ultima_vez_visto": "2026-12-04T21:07:51+00:00",
       "alerta_instantanea": false
     },
     {
@@ -561,7 +561,7 @@
       ],
       "modelo": "civic",
       "detectado": "2026-11-08T16:39:58+00:00",
-      "ultima_vez_visto": "2026-12-04T19:07:14+00:00",
+      "ultima_vez_visto": "2026-12-04T21:07:14+00:00",
       "alerta_instantanea": false
     }
   ]
