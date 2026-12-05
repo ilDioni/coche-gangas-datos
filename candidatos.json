@@ -1,12 +1,46 @@
 {
   "fuente": "wallapop",
   "generado_por": "raspberry",
-  "ultima_ejecucion": "2026-12-04T21:09:20+00:00",
+  "ultima_ejecucion": "2026-12-05T07:09:22+00:00",
   "estado": "ok",
   "errores": [],
-  "anuncios_revisados": 833,
-  "nuevos_o_rebajados_en_esta_ejecucion": 0,
+  "anuncios_revisados": 834,
+  "nuevos_o_rebajados_en_esta_ejecucion": 1,
   "candidatos": [
+    {
+      "id": "wzyrmomg5v65",
+      "titulo": "Toyota Avensis 2005",
+      "version": null,
+      "marca_modelo": "Toyota Avensis",
+      "descripcion": "🚗 TOYOTA AVENSIS – GASOLINA – CAMBIO MANUAL\n\nSe vende Toyota Avensis en color gris plata, un coche cómodo, amplio y fiable, ideal tanto para el día a día como para viajes largos.\n\nCaracterísticas:\n\n* Motor gasolina.\n* Cambio manual.\n* Interior en buen estado.\n* Asientos de tela.\n* Pantalla multimedia.\n* Amplio espacio interior.\n* Maletero espacioso.\n* Estética deportiva.\n\nCoche con una línea elegante y deportiva. Ideal para quien busca un vehículo cómodo, práctico y económico de mantener.\n\n📩 Para más información, fotos o consultas, contactar por privado, precio negociable.\n\n617350280",
+      "precio": 2900.0,
+      "anio": 2005,
+      "km": null,
+      "km_en_miles": false,
+      "combustible": "gasolina",
+      "cambio": "manual",
+      "ciudad": "Las Torres de Cotillas",
+      "provincia": "Murcia",
+      "codigo_postal": "30565",
+      "pais": "ES",
+      "distancia_km": 340,
+      "url": "https://es.wallapop.com/item/toyota-avensis-2005-1325425068",
+      "foto": "https://cdn.wallapop.com/images/10420/lx/4g/__/c10420p1325425068/i6872371875.jpg?pictureSize=W640",
+      "publicado": "2026-11-17T17:10:55+00:00",
+      "reservado": false,
+      "coste_traslado": 75,
+      "precio_efectivo": 2975.0,
+      "motor_confirmado": false,
+      "avisos": [
+        "lejos: 340 km, traslado aprox. 75 €; pide revisión en un taller de la zona antes de viajar",
+        "km sin confirmar",
+        "motor sin confirmar"
+      ],
+      "modelo": "avensis",
+      "detectado": "2026-12-05T07:08:33+00:00",
+      "ultima_vez_visto": "2026-12-05T07:08:33+00:00",
+      "alerta_instantanea": false
+    },
     {
       "id": "3zlmo15kvnjx",
       "titulo": "Toyota Yaris 2008 para repasar direcion dura",
@@ -68,7 +102,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-12-01T21:08:00+00:00",
-      "ultima_vez_visto": "2026-12-04T21:08:00+00:00",
+      "ultima_vez_visto": "2026-12-05T07:07:54+00:00",
       "alerta_instantanea": false
     },
     {
@@ -100,7 +134,7 @@
       ],
       "modelo": "ceed",
       "detectado": "2026-12-01T07:07:36+00:00",
-      "ultima_vez_visto": "2026-12-04T21:07:34+00:00",
+      "ultima_vez_visto": "2026-12-05T07:07:30+00:00",
       "rebajado_desde": 1900.0,
       "alerta_instantanea": false
     },
@@ -201,7 +235,7 @@
       ],
       "modelo": "corolla",
       "detectado": "2026-11-28T07:07:39+00:00",
-      "ultima_vez_visto": "2026-12-04T21:07:38+00:00",
+      "ultima_vez_visto": "2026-12-05T07:07:34+00:00",
       "alerta_instantanea": false
     },
     {
@@ -233,7 +267,7 @@
       ],
       "modelo": "corolla",
       "detectado": "2026-11-24T21:07:47+00:00",
-      "ultima_vez_visto": "2026-12-04T21:07:44+00:00",
+      "ultima_vez_visto": "2026-12-05T07:07:46+00:00",
       "alerta_instantanea": false
     },
     {
@@ -265,7 +299,7 @@
       ],
       "modelo": "avensis",
       "detectado": "2026-11-24T15:08:42+00:00",
-      "ultima_vez_visto": "2026-12-04T21:08:41+00:00",
+      "ultima_vez_visto": "2026-12-05T07:08:40+00:00",
       "alerta_instantanea": false
     },
     {
@@ -297,7 +331,7 @@
       ],
       "modelo": "i30",
       "detectado": "2026-11-20T17:07:21+00:00",
-      "ultima_vez_visto": "2026-12-04T21:07:24+00:00",
+      "ultima_vez_visto": "2026-12-05T07:07:22+00:00",
       "rebajado_desde": 2600.0,
       "alerta_instantanea": false
     },
@@ -331,40 +365,8 @@
       ],
       "modelo": "avensis",
       "detectado": "2026-11-19T19:08:39+00:00",
-      "ultima_vez_visto": "2026-12-04T21:08:41+00:00",
+      "ultima_vez_visto": "2026-12-05T07:08:40+00:00",
       "rebajado_desde": 1900.0,
-      "alerta_instantanea": false
-    },
-    {
-      "id": "0j2808x9mejy",
-      "titulo": "Honda Accord 2003",
-      "version": "2.0 i-VTEC 155 Confort 4p",
-      "marca_modelo": "Honda Accord",
-      "descripcion": "",
-      "precio": 1700.0,
-      "anio": 2003,
-      "km": 195555,
-      "km_en_miles": false,
-      "combustible": "gasolina",
-      "cambio": "manual",
-      "ciudad": "Barcelona",
-      "provincia": "Barcelona",
-      "codigo_postal": "08024",
-      "pais": "ES",
-      "distancia_km": 505,
-      "url": "https://es.wallapop.com/item/honda-accord-2003-1324035635",
-      "foto": "https://cdn.wallapop.com/images/10420/lw/ao/__/c10420p1324035635/i6864642795.jpg?pictureSize=W640",
-      "publicado": "2026-11-13T19:27:37+00:00",
-      "reservado": false,
-      "coste_traslado": 111,
-      "precio_efectivo": 1811.0,
-      "motor_confirmado": true,
-      "avisos": [
-        "lejos: 505 km, traslado aprox. 111 €; pide revisión en un taller de la zona antes de viajar"
-      ],
-      "modelo": "accord",
-      "detectado": "2026-11-13T21:08:13+00:00",
-      "ultima_vez_visto": "2026-12-01T07:08:26+00:00",
       "alerta_instantanea": false
     },
     {
@@ -398,7 +400,7 @@
       ],
       "modelo": "ceed",
       "detectado": "2026-11-12T19:07:35+00:00",
-      "ultima_vez_visto": "2026-12-04T21:07:29+00:00",
+      "ultima_vez_visto": "2026-12-05T07:07:27+00:00",
       "alerta_instantanea": false
     },
     {
@@ -428,7 +430,7 @@
       "avisos": [],
       "modelo": "yaris",
       "detectado": "2026-11-09T15:09:30+00:00",
-      "ultima_vez_visto": "2026-12-04T21:09:16+00:00",
+      "ultima_vez_visto": "2026-12-05T07:09:18+00:00",
       "alerta_instantanea": false
     },
     {
@@ -462,7 +464,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-11-08T16:40:52+00:00",
-      "ultima_vez_visto": "2026-12-04T21:08:04+00:00",
+      "ultima_vez_visto": "2026-12-05T07:07:57+00:00",
       "alerta_instantanea": false
     },
     {
@@ -494,7 +496,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-11-08T16:40:46+00:00",
-      "ultima_vez_visto": "2026-12-04T21:08:04+00:00",
+      "ultima_vez_visto": "2026-12-05T07:07:57+00:00",
       "alerta_instantanea": false
     },
     {
@@ -526,7 +528,7 @@
       ],
       "modelo": "corolla",
       "detectado": "2026-11-08T16:40:29+00:00",
-      "ultima_vez_visto": "2026-12-04T21:07:51+00:00",
+      "ultima_vez_visto": "2026-12-05T07:07:46+00:00",
       "alerta_instantanea": false
     },
     {
@@ -561,7 +563,7 @@
       ],
       "modelo": "civic",
       "detectado": "2026-11-08T16:39:58+00:00",
-      "ultima_vez_visto": "2026-12-04T21:07:14+00:00",
+      "ultima_vez_visto": "2026-12-05T07:07:14+00:00",
       "alerta_instantanea": false
     }
   ]
