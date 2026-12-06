@@ -1,7 +1,7 @@
 {
   "fuente": "wallapop",
   "generado_por": "raspberry",
-  "ultima_ejecucion": "2026-12-06T17:09:27+00:00",
+  "ultima_ejecucion": "2026-12-06T19:09:32+00:00",
   "estado": "ok",
   "errores": [],
   "anuncios_revisados": 829,
@@ -36,7 +36,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-12-05T11:08:13+00:00",
-      "ultima_vez_visto": "2026-12-06T17:08:10+00:00",
+      "ultima_vez_visto": "2026-12-06T19:08:14+00:00",
       "alerta_instantanea": false
     },
     {
@@ -70,7 +70,7 @@
       ],
       "modelo": "avensis",
       "detectado": "2026-12-05T07:08:33+00:00",
-      "ultima_vez_visto": "2026-12-06T17:08:43+00:00",
+      "ultima_vez_visto": "2026-12-06T19:08:44+00:00",
       "alerta_instantanea": false
     },
     {
@@ -134,7 +134,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-12-01T21:08:00+00:00",
-      "ultima_vez_visto": "2026-12-06T17:07:59+00:00",
+      "ultima_vez_visto": "2026-12-06T19:08:04+00:00",
       "alerta_instantanea": false
     },
     {
@@ -166,7 +166,7 @@
       ],
       "modelo": "ceed",
       "detectado": "2026-12-01T07:07:36+00:00",
-      "ultima_vez_visto": "2026-12-06T17:07:31+00:00",
+      "ultima_vez_visto": "2026-12-06T19:07:34+00:00",
       "rebajado_desde": 1900.0,
       "alerta_instantanea": false
     },
@@ -200,7 +200,7 @@
       ],
       "modelo": "corolla",
       "detectado": "2026-11-28T07:07:39+00:00",
-      "ultima_vez_visto": "2026-12-06T17:07:36+00:00",
+      "ultima_vez_visto": "2026-12-06T19:07:46+00:00",
       "alerta_instantanea": false
     },
     {
@@ -232,7 +232,7 @@
       ],
       "modelo": "corolla",
       "detectado": "2026-11-24T21:07:47+00:00",
-      "ultima_vez_visto": "2026-12-06T17:07:49+00:00",
+      "ultima_vez_visto": "2026-12-06T19:07:52+00:00",
       "alerta_instantanea": false
     },
     {
@@ -264,7 +264,7 @@
       ],
       "modelo": "avensis",
       "detectado": "2026-11-24T15:08:42+00:00",
-      "ultima_vez_visto": "2026-12-06T17:08:47+00:00",
+      "ultima_vez_visto": "2026-12-06T19:08:48+00:00",
       "alerta_instantanea": false
     },
     {
@@ -296,7 +296,7 @@
       ],
       "modelo": "i30",
       "detectado": "2026-11-20T17:07:21+00:00",
-      "ultima_vez_visto": "2026-12-06T17:07:20+00:00",
+      "ultima_vez_visto": "2026-12-06T19:07:21+00:00",
       "rebajado_desde": 2600.0,
       "alerta_instantanea": false
     },
@@ -330,7 +330,7 @@
       ],
       "modelo": "avensis",
       "detectado": "2026-11-19T19:08:39+00:00",
-      "ultima_vez_visto": "2026-12-06T17:08:47+00:00",
+      "ultima_vez_visto": "2026-12-06T19:08:48+00:00",
       "rebajado_desde": 1900.0,
       "alerta_instantanea": false
     },
@@ -365,7 +365,7 @@
       ],
       "modelo": "ceed",
       "detectado": "2026-11-12T19:07:35+00:00",
-      "ultima_vez_visto": "2026-12-06T17:07:24+00:00",
+      "ultima_vez_visto": "2026-12-06T19:07:28+00:00",
       "alerta_instantanea": false
     },
     {
@@ -395,7 +395,7 @@
       "avisos": [],
       "modelo": "yaris",
       "detectado": "2026-11-09T15:09:30+00:00",
-      "ultima_vez_visto": "2026-12-06T17:09:23+00:00",
+      "ultima_vez_visto": "2026-12-06T19:09:27+00:00",
       "alerta_instantanea": false
     },
     {
@@ -429,7 +429,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-11-08T16:40:52+00:00",
-      "ultima_vez_visto": "2026-12-06T17:08:04+00:00",
+      "ultima_vez_visto": "2026-12-06T19:08:08+00:00",
       "alerta_instantanea": false
     },
     {
@@ -461,7 +461,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-11-08T16:40:46+00:00",
-      "ultima_vez_visto": "2026-12-06T17:08:04+00:00",
+      "ultima_vez_visto": "2026-12-06T19:08:07+00:00",
       "alerta_instantanea": false
     },
     {
@@ -493,7 +493,7 @@
       ],
       "modelo": "corolla",
       "detectado": "2026-11-08T16:40:29+00:00",
-      "ultima_vez_visto": "2026-12-06T17:07:49+00:00",
+      "ultima_vez_visto": "2026-12-06T19:07:52+00:00",
       "alerta_instantanea": false
     },
     {
@@ -528,7 +528,7 @@
       ],
       "modelo": "civic",
       "detectado": "2026-11-08T16:39:58+00:00",
-      "ultima_vez_visto": "2026-12-06T17:07:13+00:00",
+      "ultima_vez_visto": "2026-12-06T19:07:11+00:00",
       "alerta_instantanea": false
     }
   ]
