@@ -1,12 +1,47 @@
 {
   "fuente": "wallapop",
   "generado_por": "raspberry",
-  "ultima_ejecucion": "2026-12-07T17:09:21+00:00",
+  "ultima_ejecucion": "2026-12-07T19:09:23+00:00",
   "estado": "ok",
   "errores": [],
-  "anuncios_revisados": 829,
-  "nuevos_o_rebajados_en_esta_ejecucion": 0,
+  "anuncios_revisados": 830,
+  "nuevos_o_rebajados_en_esta_ejecucion": 1,
   "candidatos": [
+    {
+      "id": "8j383e4k27z9",
+      "titulo": "Toyota Yaris 2005",
+      "version": null,
+      "marca_modelo": "Toyota Yaris",
+      "descripcion": "",
+      "precio": 1000.0,
+      "anio": 2005,
+      "km": null,
+      "km_en_miles": false,
+      "combustible": "desconocido",
+      "cambio": "desconocido",
+      "ciudad": "Barcelona",
+      "provincia": "Barcelona",
+      "codigo_postal": "08007",
+      "pais": "ES",
+      "distancia_km": 506,
+      "url": "https://es.wallapop.com/item/toyota-yaris-2005-1331162182",
+      "foto": "https://cdn.wallapop.com/images/10420/m0/jf/__/c10420p1331162182/i6906379468.jpg?pictureSize=W640",
+      "publicado": "2026-12-04T11:18:52+00:00",
+      "reservado": false,
+      "coste_traslado": 111,
+      "precio_efectivo": 1111.0,
+      "motor_confirmado": false,
+      "avisos": [
+        "lejos: 506 km, traslado aprox. 111 €; pide revisión en un taller de la zona antes de viajar",
+        "combustible sin confirmar",
+        "km sin confirmar",
+        "motor sin confirmar"
+      ],
+      "modelo": "yaris",
+      "detectado": "2026-12-07T19:09:09+00:00",
+      "ultima_vez_visto": "2026-12-07T19:09:09+00:00",
+      "alerta_instantanea": false
+    },
     {
       "id": "pj948ndmk26e",
       "titulo": "Toyota Corolla 2004",
@@ -39,7 +74,7 @@
       ],
       "modelo": "corolla",
       "detectado": "2026-12-07T09:07:37+00:00",
-      "ultima_vez_visto": "2026-12-07T17:07:40+00:00",
+      "ultima_vez_visto": "2026-12-07T19:07:41+00:00",
       "alerta_instantanea": false
     },
     {
@@ -71,7 +106,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-12-05T11:08:13+00:00",
-      "ultima_vez_visto": "2026-12-07T17:08:10+00:00",
+      "ultima_vez_visto": "2026-12-07T19:08:12+00:00",
       "alerta_instantanea": false
     },
     {
@@ -105,7 +140,7 @@
       ],
       "modelo": "avensis",
       "detectado": "2026-12-05T07:08:33+00:00",
-      "ultima_vez_visto": "2026-12-07T17:08:39+00:00",
+      "ultima_vez_visto": "2026-12-07T19:08:41+00:00",
       "alerta_instantanea": false
     },
     {
@@ -169,7 +204,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-12-01T21:08:00+00:00",
-      "ultima_vez_visto": "2026-12-07T17:08:01+00:00",
+      "ultima_vez_visto": "2026-12-07T19:08:01+00:00",
       "alerta_instantanea": false
     },
     {
@@ -201,7 +236,7 @@
       ],
       "modelo": "ceed",
       "detectado": "2026-12-01T07:07:36+00:00",
-      "ultima_vez_visto": "2026-12-07T17:07:34+00:00",
+      "ultima_vez_visto": "2026-12-07T19:07:36+00:00",
       "rebajado_desde": 1900.0,
       "alerta_instantanea": false
     },
@@ -235,7 +270,7 @@
       ],
       "modelo": "corolla",
       "detectado": "2026-11-28T07:07:39+00:00",
-      "ultima_vez_visto": "2026-12-07T17:07:46+00:00",
+      "ultima_vez_visto": "2026-12-07T19:07:46+00:00",
       "alerta_instantanea": false
     },
     {
@@ -267,7 +302,7 @@
       ],
       "modelo": "corolla",
       "detectado": "2026-11-24T21:07:47+00:00",
-      "ultima_vez_visto": "2026-12-07T17:07:51+00:00",
+      "ultima_vez_visto": "2026-12-07T19:07:52+00:00",
       "alerta_instantanea": false
     },
     {
@@ -299,7 +334,7 @@
       ],
       "modelo": "avensis",
       "detectado": "2026-11-24T15:08:42+00:00",
-      "ultima_vez_visto": "2026-12-07T17:08:44+00:00",
+      "ultima_vez_visto": "2026-12-07T19:08:48+00:00",
       "alerta_instantanea": false
     },
     {
@@ -331,7 +366,7 @@
       ],
       "modelo": "i30",
       "detectado": "2026-11-20T17:07:21+00:00",
-      "ultima_vez_visto": "2026-12-07T17:07:26+00:00",
+      "ultima_vez_visto": "2026-12-07T19:07:27+00:00",
       "rebajado_desde": 2600.0,
       "alerta_instantanea": false
     },
@@ -365,7 +400,7 @@
       ],
       "modelo": "avensis",
       "detectado": "2026-11-19T19:08:39+00:00",
-      "ultima_vez_visto": "2026-12-07T17:08:44+00:00",
+      "ultima_vez_visto": "2026-12-07T19:08:48+00:00",
       "rebajado_desde": 1900.0,
       "alerta_instantanea": false
     },
@@ -400,7 +435,7 @@
       ],
       "modelo": "ceed",
       "detectado": "2026-11-12T19:07:35+00:00",
-      "ultima_vez_visto": "2026-12-07T17:07:31+00:00",
+      "ultima_vez_visto": "2026-12-07T19:07:33+00:00",
       "alerta_instantanea": false
     },
     {
@@ -430,7 +465,7 @@
       "avisos": [],
       "modelo": "yaris",
       "detectado": "2026-11-09T15:09:30+00:00",
-      "ultima_vez_visto": "2026-12-07T17:09:17+00:00",
+      "ultima_vez_visto": "2026-12-07T19:09:19+00:00",
       "alerta_instantanea": false
     },
     {
@@ -464,7 +499,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-11-08T16:40:52+00:00",
-      "ultima_vez_visto": "2026-12-07T17:08:06+00:00",
+      "ultima_vez_visto": "2026-12-07T19:08:06+00:00",
       "alerta_instantanea": false
     },
     {
@@ -496,7 +531,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-11-08T16:40:46+00:00",
-      "ultima_vez_visto": "2026-12-07T17:08:06+00:00",
+      "ultima_vez_visto": "2026-12-07T19:08:06+00:00",
       "alerta_instantanea": false
     },
     {
@@ -528,7 +563,7 @@
       ],
       "modelo": "corolla",
       "detectado": "2026-11-08T16:40:29+00:00",
-      "ultima_vez_visto": "2026-12-07T17:07:51+00:00",
+      "ultima_vez_visto": "2026-12-07T19:07:52+00:00",
       "alerta_instantanea": false
     },
     {
@@ -563,7 +598,7 @@
       ],
       "modelo": "civic",
       "detectado": "2026-11-08T16:39:58+00:00",
-      "ultima_vez_visto": "2026-12-07T17:07:14+00:00",
+      "ultima_vez_visto": "2026-12-07T19:07:15+00:00",
       "alerta_instantanea": false
     }
   ]
