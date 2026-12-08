@@ -1,10 +1,10 @@
 {
   "fuente": "wallapop",
   "generado_por": "raspberry",
-  "ultima_ejecucion": "2026-12-08T15:09:39+00:00",
+  "ultima_ejecucion": "2026-12-08T17:09:28+00:00",
   "estado": "ok",
   "errores": [],
-  "anuncios_revisados": 829,
+  "anuncios_revisados": 830,
   "nuevos_o_rebajados_en_esta_ejecucion": 0,
   "candidatos": [
     {
@@ -39,7 +39,7 @@
       ],
       "modelo": "yaris",
       "detectado": "2026-12-07T19:09:09+00:00",
-      "ultima_vez_visto": "2026-12-08T15:09:22+00:00",
+      "ultima_vez_visto": "2026-12-08T17:09:15+00:00",
       "alerta_instantanea": false
     },
     {
@@ -74,7 +74,7 @@
       ],
       "modelo": "corolla",
       "detectado": "2026-12-07T09:07:37+00:00",
-      "ultima_vez_visto": "2026-12-08T15:07:37+00:00",
+      "ultima_vez_visto": "2026-12-08T17:07:36+00:00",
       "alerta_instantanea": false
     },
     {
@@ -106,7 +106,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-12-05T11:08:13+00:00",
-      "ultima_vez_visto": "2026-12-08T15:08:12+00:00",
+      "ultima_vez_visto": "2026-12-08T17:08:11+00:00",
       "alerta_instantanea": false
     },
     {
@@ -140,39 +140,7 @@
       ],
       "modelo": "avensis",
       "detectado": "2026-12-05T07:08:33+00:00",
-      "ultima_vez_visto": "2026-12-08T15:08:50+00:00",
-      "alerta_instantanea": false
-    },
-    {
-      "id": "3zlmo15kvnjx",
-      "titulo": "Toyota Yaris 2008 para repasar direcion dura",
-      "version": "1.3 VVT-i 87 Blue 5p",
-      "marca_modelo": "Toyota Yaris",
-      "descripcion": "Toyota Yaris  con cosas de chapa  y habría que can baje dos ruedas por resecas y la dirección va dura por la columna vehículo se vende sin garantia ninguna y venta en estado para profesionales no ofertas inutiles bloqueo directamente",
-      "precio": 2300.0,
-      "anio": 2008,
-      "km": 167000,
-      "km_en_miles": false,
-      "combustible": "gasolina",
-      "cambio": "manual",
-      "ciudad": "Sant Antoni de Vilamajor",
-      "provincia": "Barcelona",
-      "codigo_postal": "08459",
-      "pais": "ES",
-      "distancia_km": 530,
-      "url": "https://es.wallapop.com/item/toyota-yaris-2008-para-repasar-direcion-dura-1331242521",
-      "foto": "https://cdn.wallapop.com/images/10420/m0/l5/__/c10420p1331242521/i6907024157.jpg?pictureSize=W640",
-      "publicado": "2026-12-04T15:08:55+00:00",
-      "reservado": false,
-      "coste_traslado": 117,
-      "precio_efectivo": 2417.0,
-      "motor_confirmado": true,
-      "avisos": [
-        "lejos: 530 km, traslado aprox. 117 €; pide revisión en un taller de la zona antes de viajar"
-      ],
-      "modelo": "yaris",
-      "detectado": "2026-12-04T17:09:07+00:00",
-      "ultima_vez_visto": "2026-12-04T17:09:07+00:00",
+      "ultima_vez_visto": "2026-12-08T17:08:42+00:00",
       "alerta_instantanea": false
     },
     {
@@ -204,7 +172,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-12-01T21:08:00+00:00",
-      "ultima_vez_visto": "2026-12-08T15:08:01+00:00",
+      "ultima_vez_visto": "2026-12-08T17:08:01+00:00",
       "alerta_instantanea": false
     },
     {
@@ -236,7 +204,7 @@
       ],
       "modelo": "ceed",
       "detectado": "2026-12-01T07:07:36+00:00",
-      "ultima_vez_visto": "2026-12-08T15:07:33+00:00",
+      "ultima_vez_visto": "2026-12-08T17:07:32+00:00",
       "rebajado_desde": 1900.0,
       "alerta_instantanea": false
     },
@@ -270,7 +238,7 @@
       ],
       "modelo": "corolla",
       "detectado": "2026-11-28T07:07:39+00:00",
-      "ultima_vez_visto": "2026-12-08T15:07:44+00:00",
+      "ultima_vez_visto": "2026-12-08T17:07:41+00:00",
       "alerta_instantanea": false
     },
     {
@@ -302,7 +270,7 @@
       ],
       "modelo": "corolla",
       "detectado": "2026-11-24T21:07:47+00:00",
-      "ultima_vez_visto": "2026-12-08T15:07:51+00:00",
+      "ultima_vez_visto": "2026-12-08T17:07:48+00:00",
       "alerta_instantanea": false
     },
     {
@@ -334,7 +302,7 @@
       ],
       "modelo": "avensis",
       "detectado": "2026-11-24T15:08:42+00:00",
-      "ultima_vez_visto": "2026-12-08T15:08:56+00:00",
+      "ultima_vez_visto": "2026-12-08T17:08:46+00:00",
       "alerta_instantanea": false
     },
     {
@@ -366,7 +334,7 @@
       ],
       "modelo": "i30",
       "detectado": "2026-11-20T17:07:21+00:00",
-      "ultima_vez_visto": "2026-12-08T15:07:23+00:00",
+      "ultima_vez_visto": "2026-12-08T17:07:21+00:00",
       "rebajado_desde": 2600.0,
       "alerta_instantanea": false
     },
@@ -400,7 +368,7 @@
       ],
       "modelo": "avensis",
       "detectado": "2026-11-19T19:08:39+00:00",
-      "ultima_vez_visto": "2026-12-08T15:08:56+00:00",
+      "ultima_vez_visto": "2026-12-08T17:08:46+00:00",
       "rebajado_desde": 1900.0,
       "alerta_instantanea": false
     },
@@ -435,7 +403,7 @@
       ],
       "modelo": "ceed",
       "detectado": "2026-11-12T19:07:35+00:00",
-      "ultima_vez_visto": "2026-12-08T15:07:27+00:00",
+      "ultima_vez_visto": "2026-12-08T17:07:27+00:00",
       "alerta_instantanea": false
     },
     {
@@ -465,7 +433,7 @@
       "avisos": [],
       "modelo": "yaris",
       "detectado": "2026-11-09T15:09:30+00:00",
-      "ultima_vez_visto": "2026-12-08T15:09:34+00:00",
+      "ultima_vez_visto": "2026-12-08T17:09:24+00:00",
       "alerta_instantanea": false
     },
     {
@@ -531,7 +499,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-11-08T16:40:46+00:00",
-      "ultima_vez_visto": "2026-12-08T15:08:07+00:00",
+      "ultima_vez_visto": "2026-12-08T17:08:05+00:00",
       "alerta_instantanea": false
     },
     {
@@ -563,7 +531,7 @@
       ],
       "modelo": "corolla",
       "detectado": "2026-11-08T16:40:29+00:00",
-      "ultima_vez_visto": "2026-12-08T15:07:51+00:00",
+      "ultima_vez_visto": "2026-12-08T17:07:48+00:00",
       "alerta_instantanea": false
     },
     {
@@ -598,7 +566,7 @@
       ],
       "modelo": "civic",
       "detectado": "2026-11-08T16:39:58+00:00",
-      "ultima_vez_visto": "2026-12-08T15:07:12+00:00",
+      "ultima_vez_visto": "2026-12-08T17:07:11+00:00",
       "alerta_instantanea": false
     }
   ]
