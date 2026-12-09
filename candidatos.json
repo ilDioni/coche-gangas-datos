@@ -1,12 +1,46 @@
 {
   "fuente": "wallapop",
   "generado_por": "raspberry",
-  "ultima_ejecucion": "2026-12-09T07:09:17+00:00",
+  "ultima_ejecucion": "2026-12-09T09:09:27+00:00",
   "estado": "ok",
   "errores": [],
-  "anuncios_revisados": 829,
-  "nuevos_o_rebajados_en_esta_ejecucion": 0,
+  "anuncios_revisados": 831,
+  "nuevos_o_rebajados_en_esta_ejecucion": 1,
   "candidatos": [
+    {
+      "id": "wzyrdqrvvx65",
+      "titulo": "KIA Ceed 2008",
+      "version": null,
+      "marca_modelo": "KIA Ceed",
+      "descripcion": "Vendo mi coche Kia Seed gasolina está muy bien",
+      "precio": 2500.0,
+      "anio": 2008,
+      "km": null,
+      "km_en_miles": false,
+      "combustible": "gasolina",
+      "cambio": "desconocido",
+      "ciudad": "Cartaya",
+      "provincia": "Huelva",
+      "codigo_postal": "21450",
+      "pais": "ES",
+      "distancia_km": 459,
+      "url": "https://es.wallapop.com/item/kia-ceed-2008-1332834344",
+      "foto": "https://cdn.wallapop.com/images/10420/m1/j9/__/c10420p1332834344/i6914720904.jpg?pictureSize=W640",
+      "publicado": "2026-12-09T08:25:01+00:00",
+      "reservado": false,
+      "coste_traslado": 101,
+      "precio_efectivo": 2601.0,
+      "motor_confirmado": false,
+      "avisos": [
+        "lejos: 459 km, traslado aprox. 101 €; pide revisión en un taller de la zona antes de viajar",
+        "km sin confirmar",
+        "motor sin confirmar"
+      ],
+      "modelo": "ceed",
+      "detectado": "2026-12-09T09:07:29+00:00",
+      "ultima_vez_visto": "2026-12-09T09:07:29+00:00",
+      "alerta_instantanea": false
+    },
     {
       "id": "wzyrm53v7p65",
       "titulo": "honda motor perfecto",
@@ -37,7 +71,7 @@
       ],
       "modelo": "accord",
       "detectado": "2026-12-08T21:08:26+00:00",
-      "ultima_vez_visto": "2026-12-09T07:08:19+00:00",
+      "ultima_vez_visto": "2026-12-09T09:08:37+00:00",
       "alerta_instantanea": false
     },
     {
@@ -69,7 +103,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-12-08T21:08:00+00:00",
-      "ultima_vez_visto": "2026-12-09T07:07:54+00:00",
+      "ultima_vez_visto": "2026-12-09T09:08:06+00:00",
       "alerta_instantanea": false
     },
     {
@@ -104,7 +138,7 @@
       ],
       "modelo": "yaris",
       "detectado": "2026-12-07T19:09:09+00:00",
-      "ultima_vez_visto": "2026-12-09T07:09:01+00:00",
+      "ultima_vez_visto": "2026-12-09T09:09:13+00:00",
       "alerta_instantanea": false
     },
     {
@@ -139,7 +173,7 @@
       ],
       "modelo": "corolla",
       "detectado": "2026-12-07T09:07:37+00:00",
-      "ultima_vez_visto": "2026-12-09T07:07:34+00:00",
+      "ultima_vez_visto": "2026-12-09T09:07:43+00:00",
       "alerta_instantanea": false
     },
     {
@@ -171,7 +205,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-12-05T11:08:13+00:00",
-      "ultima_vez_visto": "2026-12-09T07:08:05+00:00",
+      "ultima_vez_visto": "2026-12-09T09:08:20+00:00",
       "alerta_instantanea": false
     },
     {
@@ -205,7 +239,7 @@
       ],
       "modelo": "avensis",
       "detectado": "2026-12-05T07:08:33+00:00",
-      "ultima_vez_visto": "2026-12-09T07:08:32+00:00",
+      "ultima_vez_visto": "2026-12-09T09:08:48+00:00",
       "alerta_instantanea": false
     },
     {
@@ -237,7 +271,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-12-01T21:08:00+00:00",
-      "ultima_vez_visto": "2026-12-09T07:07:54+00:00",
+      "ultima_vez_visto": "2026-12-09T09:08:06+00:00",
       "alerta_instantanea": false
     },
     {
@@ -269,7 +303,7 @@
       ],
       "modelo": "ceed",
       "detectado": "2026-12-01T07:07:36+00:00",
-      "ultima_vez_visto": "2026-12-09T07:07:30+00:00",
+      "ultima_vez_visto": "2026-12-09T09:07:36+00:00",
       "rebajado_desde": 1900.0,
       "alerta_instantanea": false
     },
@@ -303,7 +337,7 @@
       ],
       "modelo": "corolla",
       "detectado": "2026-11-28T07:07:39+00:00",
-      "ultima_vez_visto": "2026-12-09T07:07:38+00:00",
+      "ultima_vez_visto": "2026-12-09T09:07:50+00:00",
       "alerta_instantanea": false
     },
     {
@@ -335,7 +369,7 @@
       ],
       "modelo": "corolla",
       "detectado": "2026-11-24T21:07:47+00:00",
-      "ultima_vez_visto": "2026-12-09T07:07:42+00:00",
+      "ultima_vez_visto": "2026-12-09T09:07:56+00:00",
       "alerta_instantanea": false
     },
     {
@@ -367,7 +401,7 @@
       ],
       "modelo": "avensis",
       "detectado": "2026-11-24T15:08:42+00:00",
-      "ultima_vez_visto": "2026-12-09T07:08:38+00:00",
+      "ultima_vez_visto": "2026-12-09T09:08:52+00:00",
       "alerta_instantanea": false
     },
     {
@@ -399,7 +433,7 @@
       ],
       "modelo": "i30",
       "detectado": "2026-11-20T17:07:21+00:00",
-      "ultima_vez_visto": "2026-12-09T07:07:20+00:00",
+      "ultima_vez_visto": "2026-12-09T09:07:25+00:00",
       "rebajado_desde": 2600.0,
       "alerta_instantanea": false
     },
@@ -433,7 +467,7 @@
       ],
       "modelo": "avensis",
       "detectado": "2026-11-19T19:08:39+00:00",
-      "ultima_vez_visto": "2026-12-09T07:08:38+00:00",
+      "ultima_vez_visto": "2026-12-09T09:08:52+00:00",
       "rebajado_desde": 1900.0,
       "alerta_instantanea": false
     },
@@ -468,7 +502,7 @@
       ],
       "modelo": "ceed",
       "detectado": "2026-11-12T19:07:35+00:00",
-      "ultima_vez_visto": "2026-12-09T07:07:25+00:00",
+      "ultima_vez_visto": "2026-12-09T09:07:29+00:00",
       "alerta_instantanea": false
     },
     {
@@ -498,7 +532,7 @@
       "avisos": [],
       "modelo": "yaris",
       "detectado": "2026-11-09T15:09:30+00:00",
-      "ultima_vez_visto": "2026-12-09T07:09:12+00:00",
+      "ultima_vez_visto": "2026-12-09T09:09:23+00:00",
       "alerta_instantanea": false
     },
     {
@@ -564,7 +598,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-11-08T16:40:46+00:00",
-      "ultima_vez_visto": "2026-12-09T07:08:00+00:00",
+      "ultima_vez_visto": "2026-12-09T09:08:13+00:00",
       "alerta_instantanea": false
     },
     {
@@ -596,7 +630,7 @@
       ],
       "modelo": "corolla",
       "detectado": "2026-11-08T16:40:29+00:00",
-      "ultima_vez_visto": "2026-12-09T07:07:42+00:00",
+      "ultima_vez_visto": "2026-12-09T09:07:56+00:00",
       "alerta_instantanea": false
     },
     {
@@ -631,7 +665,7 @@
       ],
       "modelo": "civic",
       "detectado": "2026-11-08T16:39:58+00:00",
-      "ultima_vez_visto": "2026-12-09T07:07:11+00:00",
+      "ultima_vez_visto": "2026-12-09T09:07:14+00:00",
       "alerta_instantanea": false
     }
   ]
