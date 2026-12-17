@@ -1,12 +1,44 @@
 {
   "fuente": "wallapop",
   "generado_por": "raspberry",
-  "ultima_ejecucion": "2026-12-17T15:09:33+00:00",
+  "ultima_ejecucion": "2026-12-17T17:09:28+00:00",
   "estado": "ok",
   "errores": [],
-  "anuncios_revisados": 845,
-  "nuevos_o_rebajados_en_esta_ejecucion": 0,
+  "anuncios_revisados": 842,
+  "nuevos_o_rebajados_en_esta_ejecucion": 1,
   "candidatos": [
+    {
+      "id": "mzn39v3og7jn",
+      "titulo": "Toyota Avensis 2004",
+      "version": "1.8 VVT-i 129 Sol 5p",
+      "marca_modelo": "Toyota Avensis",
+      "descripcion": "Se vende Toyota Avensis del año 2004, motor gasolina. Vehículo en muy buen estado, cuidado y totalmente revisado. Mecánica en perfecto funcionamiento, listo para circular y disfrutar sin necesidad de hacerle nada. ITV en vigor hasta el año que viene.\n¡¡Acepto prueva mecanica!!\n\n¡Coche fiable, cómodo y muy bien conservado! Mejor ver y probar.",
+      "precio": 2900.0,
+      "anio": 2004,
+      "km": 191500,
+      "km_en_miles": false,
+      "combustible": "gasolina",
+      "cambio": "manual",
+      "ciudad": "Gelves",
+      "provincia": "Sevilla",
+      "codigo_postal": "41120",
+      "pais": "ES",
+      "distancia_km": 397,
+      "url": "https://es.wallapop.com/item/toyota-avensis-2004-1330841125",
+      "foto": "https://cdn.wallapop.com/images/10420/m0/cj/__/c10420p1330841125/i6904064081.jpg?pictureSize=W640",
+      "publicado": "2026-12-03T12:58:22+00:00",
+      "reservado": false,
+      "coste_traslado": 87,
+      "precio_efectivo": 2987.0,
+      "motor_confirmado": true,
+      "avisos": [
+        "lejos: 397 km, traslado aprox. 87 €; pide revisión en un taller de la zona antes de viajar"
+      ],
+      "modelo": "avensis",
+      "detectado": "2026-12-17T17:08:35+00:00",
+      "ultima_vez_visto": "2026-12-17T17:08:35+00:00",
+      "alerta_instantanea": false
+    },
     {
       "id": "3zlmowqrg8jx",
       "titulo": "Toyota Yaris 2008",
@@ -34,7 +66,7 @@
       "avisos": [],
       "modelo": "yaris",
       "detectado": "2026-12-16T21:09:18+00:00",
-      "ultima_vez_visto": "2026-12-17T15:09:18+00:00",
+      "ultima_vez_visto": "2026-12-17T17:09:11+00:00",
       "alerta_instantanea": false
     },
     {
@@ -67,7 +99,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-12-16T13:08:07+00:00",
-      "ultima_vez_visto": "2026-12-17T15:08:06+00:00",
+      "ultima_vez_visto": "2026-12-17T17:08:02+00:00",
       "alerta_instantanea": false
     },
     {
@@ -101,7 +133,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-12-16T11:08:09+00:00",
-      "ultima_vez_visto": "2026-12-17T15:08:06+00:00",
+      "ultima_vez_visto": "2026-12-17T17:08:02+00:00",
       "alerta_instantanea": false
     },
     {
@@ -133,7 +165,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-12-14T15:08:06+00:00",
-      "ultima_vez_visto": "2026-12-17T15:08:06+00:00",
+      "ultima_vez_visto": "2026-12-17T17:08:02+00:00",
       "alerta_instantanea": false
     },
     {
@@ -163,7 +195,7 @@
       "avisos": [],
       "modelo": "avensis",
       "detectado": "2026-12-09T19:08:35+00:00",
-      "ultima_vez_visto": "2026-12-17T15:08:43+00:00",
+      "ultima_vez_visto": "2026-12-17T17:08:35+00:00",
       "alerta_instantanea": false
     },
     {
@@ -198,7 +230,7 @@
       ],
       "modelo": "ceed",
       "detectado": "2026-12-09T09:07:29+00:00",
-      "ultima_vez_visto": "2026-12-17T15:07:32+00:00",
+      "ultima_vez_visto": "2026-12-17T17:07:32+00:00",
       "alerta_instantanea": false
     },
     {
@@ -231,7 +263,7 @@
       ],
       "modelo": "accord",
       "detectado": "2026-12-08T21:08:26+00:00",
-      "ultima_vez_visto": "2026-12-17T15:08:31+00:00",
+      "ultima_vez_visto": "2026-12-17T17:08:26+00:00",
       "alerta_instantanea": false
     },
     {
@@ -298,7 +330,7 @@
       ],
       "modelo": "yaris",
       "detectado": "2026-12-07T19:09:09+00:00",
-      "ultima_vez_visto": "2026-12-17T15:09:18+00:00",
+      "ultima_vez_visto": "2026-12-17T17:09:11+00:00",
       "alerta_instantanea": false
     },
     {
@@ -333,7 +365,7 @@
       ],
       "modelo": "corolla",
       "detectado": "2026-12-07T09:07:37+00:00",
-      "ultima_vez_visto": "2026-12-17T15:07:50+00:00",
+      "ultima_vez_visto": "2026-12-17T17:07:45+00:00",
       "alerta_instantanea": false
     },
     {
@@ -399,7 +431,7 @@
       ],
       "modelo": "avensis",
       "detectado": "2026-12-05T07:08:33+00:00",
-      "ultima_vez_visto": "2026-12-17T15:08:48+00:00",
+      "ultima_vez_visto": "2026-12-17T17:08:41+00:00",
       "alerta_instantanea": false
     },
     {
@@ -431,7 +463,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-12-01T21:08:00+00:00",
-      "ultima_vez_visto": "2026-12-17T15:08:12+00:00",
+      "ultima_vez_visto": "2026-12-17T17:08:08+00:00",
       "alerta_instantanea": false
     },
     {
@@ -497,7 +529,7 @@
       ],
       "modelo": "corolla",
       "detectado": "2026-11-28T07:07:39+00:00",
-      "ultima_vez_visto": "2026-12-17T15:07:50+00:00",
+      "ultima_vez_visto": "2026-12-17T17:07:45+00:00",
       "alerta_instantanea": false
     },
     {
@@ -529,7 +561,7 @@
       ],
       "modelo": "corolla",
       "detectado": "2026-11-24T21:07:47+00:00",
-      "ultima_vez_visto": "2026-12-17T15:07:56+00:00",
+      "ultima_vez_visto": "2026-12-17T17:07:52+00:00",
       "alerta_instantanea": false
     },
     {
@@ -593,7 +625,7 @@
       ],
       "modelo": "i30",
       "detectado": "2026-11-20T17:07:21+00:00",
-      "ultima_vez_visto": "2026-12-17T15:07:25+00:00",
+      "ultima_vez_visto": "2026-12-17T17:07:21+00:00",
       "rebajado_desde": 2600.0,
       "alerta_instantanea": false
     },
@@ -658,7 +690,7 @@
       "avisos": [],
       "modelo": "yaris",
       "detectado": "2026-11-09T15:09:30+00:00",
-      "ultima_vez_visto": "2026-12-17T15:09:29+00:00",
+      "ultima_vez_visto": "2026-12-17T17:09:21+00:00",
       "alerta_instantanea": false
     },
     {
@@ -690,7 +722,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-11-08T16:40:46+00:00",
-      "ultima_vez_visto": "2026-12-17T15:08:12+00:00",
+      "ultima_vez_visto": "2026-12-17T17:08:08+00:00",
       "alerta_instantanea": false
     },
     {
