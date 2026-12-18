@@ -1,12 +1,80 @@
 {
   "fuente": "wallapop",
   "generado_por": "raspberry",
-  "ultima_ejecucion": "2026-12-17T21:09:37+00:00",
+  "ultima_ejecucion": "2026-12-18T07:09:35+00:00",
   "estado": "ok",
   "errores": [],
-  "anuncios_revisados": 845,
-  "nuevos_o_rebajados_en_esta_ejecucion": 1,
+  "anuncios_revisados": 848,
+  "nuevos_o_rebajados_en_esta_ejecucion": 2,
   "candidatos": [
+    {
+      "id": "xzoge9kqewj9",
+      "titulo": "Honda Accord 2004",
+      "version": null,
+      "marca_modelo": "Honda Accord",
+      "descripcion": "Se vende por que se compra un coche nuevo",
+      "precio": 1300.0,
+      "anio": 2004,
+      "km": null,
+      "km_en_miles": false,
+      "combustible": "desconocido",
+      "cambio": "manual",
+      "ciudad": "Sant Andreu de la Barca",
+      "provincia": "Barcelona",
+      "codigo_postal": "08740",
+      "pais": "ES",
+      "distancia_km": 490,
+      "url": "https://es.wallapop.com/item/honda-accord-2004-1335739381",
+      "foto": "https://cdn.wallapop.com/images/10420/m3/9j/__/c10420p1335739381/i6931599299.jpg?pictureSize=W640",
+      "publicado": "2026-12-18T00:47:44+00:00",
+      "reservado": false,
+      "coste_traslado": 108,
+      "precio_efectivo": 1408.0,
+      "motor_confirmado": false,
+      "avisos": [
+        "lejos: 490 km, traslado aprox. 108 €; pide revisión en un taller de la zona antes de viajar",
+        "combustible sin confirmar",
+        "km sin confirmar",
+        "motor sin confirmar"
+      ],
+      "modelo": "accord",
+      "detectado": "2026-12-18T07:08:24+00:00",
+      "ultima_vez_visto": "2026-12-18T07:08:24+00:00",
+      "alerta_instantanea": false
+    },
+    {
+      "id": "wzyrdw7l8x65",
+      "titulo": "Mazda 3 2005",
+      "version": "1.6 CRTD 109 Active 5p",
+      "marca_modelo": "Mazda 3",
+      "descripcion": "Buen estado",
+      "precio": 2000.0,
+      "anio": 2005,
+      "km": null,
+      "km_en_miles": false,
+      "combustible": "gasolina",
+      "cambio": "manual",
+      "ciudad": "Catarroja",
+      "provincia": "Valencia",
+      "codigo_postal": "46470",
+      "pais": "ES",
+      "distancia_km": 303,
+      "url": "https://es.wallapop.com/item/mazda-3-2005-1335772592",
+      "foto": "https://cdn.wallapop.com/images/10420/m3/a8/__/c10420p1335772592/i6931842763.jpg?pictureSize=W640",
+      "publicado": "2026-12-18T06:55:10+00:00",
+      "reservado": false,
+      "coste_traslado": 67,
+      "precio_efectivo": 2067.0,
+      "motor_confirmado": true,
+      "avisos": [
+        "lejos: 303 km, traslado aprox. 67 €; pide revisión en un taller de la zona antes de viajar",
+        "km sin confirmar"
+      ],
+      "modelo": "mazda3",
+      "detectado": "2026-12-18T07:08:04+00:00",
+      "ultima_vez_visto": "2026-12-18T07:08:04+00:00",
+      "alerta_instantanea": false
+    },
     {
       "id": "v6gp8xlvo26e",
       "titulo": "Mazda 3 2007",
@@ -36,7 +104,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-12-17T21:08:07+00:00",
-      "ultima_vez_visto": "2026-12-17T21:08:07+00:00",
+      "ultima_vez_visto": "2026-12-18T07:08:04+00:00",
       "alerta_instantanea": false
     },
     {
@@ -70,7 +138,7 @@
       ],
       "modelo": "ceed",
       "detectado": "2026-12-17T19:07:34+00:00",
-      "ultima_vez_visto": "2026-12-17T21:07:36+00:00",
+      "ultima_vez_visto": "2026-12-18T07:07:36+00:00",
       "alerta_instantanea": false
     },
     {
@@ -102,7 +170,7 @@
       ],
       "modelo": "avensis",
       "detectado": "2026-12-17T17:08:35+00:00",
-      "ultima_vez_visto": "2026-12-17T21:08:43+00:00",
+      "ultima_vez_visto": "2026-12-18T07:08:40+00:00",
       "alerta_instantanea": false
     },
     {
@@ -132,7 +200,7 @@
       "avisos": [],
       "modelo": "yaris",
       "detectado": "2026-12-16T21:09:18+00:00",
-      "ultima_vez_visto": "2026-12-17T21:09:20+00:00",
+      "ultima_vez_visto": "2026-12-18T07:09:17+00:00",
       "alerta_instantanea": false
     },
     {
@@ -165,7 +233,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-12-16T13:08:07+00:00",
-      "ultima_vez_visto": "2026-12-17T21:08:07+00:00",
+      "ultima_vez_visto": "2026-12-18T07:08:04+00:00",
       "alerta_instantanea": false
     },
     {
@@ -199,7 +267,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-12-16T11:08:09+00:00",
-      "ultima_vez_visto": "2026-12-17T21:08:07+00:00",
+      "ultima_vez_visto": "2026-12-18T07:08:04+00:00",
       "alerta_instantanea": false
     },
     {
@@ -231,7 +299,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-12-14T15:08:06+00:00",
-      "ultima_vez_visto": "2026-12-17T21:08:07+00:00",
+      "ultima_vez_visto": "2026-12-18T07:08:04+00:00",
       "alerta_instantanea": false
     },
     {
@@ -261,7 +329,7 @@
       "avisos": [],
       "modelo": "avensis",
       "detectado": "2026-12-09T19:08:35+00:00",
-      "ultima_vez_visto": "2026-12-17T21:08:43+00:00",
+      "ultima_vez_visto": "2026-12-18T07:08:40+00:00",
       "alerta_instantanea": false
     },
     {
@@ -296,7 +364,7 @@
       ],
       "modelo": "ceed",
       "detectado": "2026-12-09T09:07:29+00:00",
-      "ultima_vez_visto": "2026-12-17T21:07:36+00:00",
+      "ultima_vez_visto": "2026-12-18T07:07:36+00:00",
       "alerta_instantanea": false
     },
     {
@@ -329,7 +397,7 @@
       ],
       "modelo": "accord",
       "detectado": "2026-12-08T21:08:26+00:00",
-      "ultima_vez_visto": "2026-12-17T21:08:32+00:00",
+      "ultima_vez_visto": "2026-12-18T07:08:28+00:00",
       "alerta_instantanea": false
     },
     {
@@ -396,7 +464,7 @@
       ],
       "modelo": "yaris",
       "detectado": "2026-12-07T19:09:09+00:00",
-      "ultima_vez_visto": "2026-12-17T21:09:20+00:00",
+      "ultima_vez_visto": "2026-12-18T07:09:17+00:00",
       "alerta_instantanea": false
     },
     {
@@ -431,7 +499,7 @@
       ],
       "modelo": "corolla",
       "detectado": "2026-12-07T09:07:37+00:00",
-      "ultima_vez_visto": "2026-12-17T21:07:51+00:00",
+      "ultima_vez_visto": "2026-12-18T07:07:48+00:00",
       "alerta_instantanea": false
     },
     {
@@ -497,7 +565,7 @@
       ],
       "modelo": "avensis",
       "detectado": "2026-12-05T07:08:33+00:00",
-      "ultima_vez_visto": "2026-12-17T21:08:50+00:00",
+      "ultima_vez_visto": "2026-12-18T07:08:45+00:00",
       "alerta_instantanea": false
     },
     {
@@ -529,7 +597,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-12-01T21:08:00+00:00",
-      "ultima_vez_visto": "2026-12-17T21:08:10+00:00",
+      "ultima_vez_visto": "2026-12-18T07:08:08+00:00",
       "alerta_instantanea": false
     },
     {
@@ -595,7 +663,7 @@
       ],
       "modelo": "corolla",
       "detectado": "2026-11-28T07:07:39+00:00",
-      "ultima_vez_visto": "2026-12-17T21:07:51+00:00",
+      "ultima_vez_visto": "2026-12-18T07:07:48+00:00",
       "alerta_instantanea": false
     },
     {
@@ -627,7 +695,7 @@
       ],
       "modelo": "corolla",
       "detectado": "2026-11-24T21:07:47+00:00",
-      "ultima_vez_visto": "2026-12-17T21:07:55+00:00",
+      "ultima_vez_visto": "2026-12-18T07:07:55+00:00",
       "alerta_instantanea": false
     },
     {
@@ -691,7 +759,7 @@
       ],
       "modelo": "i30",
       "detectado": "2026-11-20T17:07:21+00:00",
-      "ultima_vez_visto": "2026-12-17T21:07:23+00:00",
+      "ultima_vez_visto": "2026-12-18T07:07:22+00:00",
       "rebajado_desde": 2600.0,
       "alerta_instantanea": false
     },
@@ -756,7 +824,7 @@
       "avisos": [],
       "modelo": "yaris",
       "detectado": "2026-11-09T15:09:30+00:00",
-      "ultima_vez_visto": "2026-12-17T21:09:30+00:00",
+      "ultima_vez_visto": "2026-12-18T07:09:29+00:00",
       "alerta_instantanea": false
     },
     {
@@ -788,7 +856,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-11-08T16:40:46+00:00",
-      "ultima_vez_visto": "2026-12-17T21:08:10+00:00",
+      "ultima_vez_visto": "2026-12-18T07:08:14+00:00",
       "alerta_instantanea": false
     },
     {
