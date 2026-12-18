@@ -1,7 +1,7 @@
 {
   "fuente": "wallapop",
   "generado_por": "raspberry",
-  "ultima_ejecucion": "2026-12-18T11:09:41+00:00",
+  "ultima_ejecucion": "2026-12-18T13:09:26+00:00",
   "estado": "ok",
   "errores": [],
   "anuncios_revisados": 846,
@@ -39,7 +39,7 @@
       ],
       "modelo": "accord",
       "detectado": "2026-12-18T07:08:24+00:00",
-      "ultima_vez_visto": "2026-12-18T11:08:29+00:00",
+      "ultima_vez_visto": "2026-12-18T13:08:24+00:00",
       "alerta_instantanea": false
     },
     {
@@ -72,7 +72,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-12-18T07:08:04+00:00",
-      "ultima_vez_visto": "2026-12-18T11:08:09+00:00",
+      "ultima_vez_visto": "2026-12-18T13:08:00+00:00",
       "alerta_instantanea": false
     },
     {
@@ -104,7 +104,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-12-17T21:08:07+00:00",
-      "ultima_vez_visto": "2026-12-18T11:08:09+00:00",
+      "ultima_vez_visto": "2026-12-18T13:08:00+00:00",
       "alerta_instantanea": false
     },
     {
@@ -138,7 +138,7 @@
       ],
       "modelo": "ceed",
       "detectado": "2026-12-17T19:07:34+00:00",
-      "ultima_vez_visto": "2026-12-18T11:07:36+00:00",
+      "ultima_vez_visto": "2026-12-18T13:07:31+00:00",
       "alerta_instantanea": false
     },
     {
@@ -170,7 +170,7 @@
       ],
       "modelo": "avensis",
       "detectado": "2026-12-17T17:08:35+00:00",
-      "ultima_vez_visto": "2026-12-18T11:08:47+00:00",
+      "ultima_vez_visto": "2026-12-18T13:08:40+00:00",
       "alerta_instantanea": false
     },
     {
@@ -233,7 +233,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-12-16T13:08:07+00:00",
-      "ultima_vez_visto": "2026-12-18T11:08:09+00:00",
+      "ultima_vez_visto": "2026-12-18T13:08:00+00:00",
       "alerta_instantanea": false
     },
     {
@@ -267,7 +267,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-12-16T11:08:09+00:00",
-      "ultima_vez_visto": "2026-12-18T11:08:09+00:00",
+      "ultima_vez_visto": "2026-12-18T13:08:00+00:00",
       "alerta_instantanea": false
     },
     {
@@ -299,7 +299,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-12-14T15:08:06+00:00",
-      "ultima_vez_visto": "2026-12-18T11:08:09+00:00",
+      "ultima_vez_visto": "2026-12-18T13:08:00+00:00",
       "alerta_instantanea": false
     },
     {
@@ -329,7 +329,7 @@
       "avisos": [],
       "modelo": "avensis",
       "detectado": "2026-12-09T19:08:35+00:00",
-      "ultima_vez_visto": "2026-12-18T11:08:47+00:00",
+      "ultima_vez_visto": "2026-12-18T13:08:40+00:00",
       "alerta_instantanea": false
     },
     {
@@ -364,7 +364,7 @@
       ],
       "modelo": "ceed",
       "detectado": "2026-12-09T09:07:29+00:00",
-      "ultima_vez_visto": "2026-12-18T11:07:36+00:00",
+      "ultima_vez_visto": "2026-12-18T13:07:31+00:00",
       "alerta_instantanea": false
     },
     {
@@ -397,7 +397,7 @@
       ],
       "modelo": "accord",
       "detectado": "2026-12-08T21:08:26+00:00",
-      "ultima_vez_visto": "2026-12-18T11:08:35+00:00",
+      "ultima_vez_visto": "2026-12-18T13:08:29+00:00",
       "alerta_instantanea": false
     },
     {
@@ -432,7 +432,7 @@
       ],
       "modelo": "yaris",
       "detectado": "2026-12-07T19:09:09+00:00",
-      "ultima_vez_visto": "2026-12-18T11:09:27+00:00",
+      "ultima_vez_visto": "2026-12-18T13:09:13+00:00",
       "alerta_instantanea": false
     },
     {
@@ -467,39 +467,7 @@
       ],
       "modelo": "corolla",
       "detectado": "2026-12-07T09:07:37+00:00",
-      "ultima_vez_visto": "2026-12-18T11:07:53+00:00",
-      "alerta_instantanea": false
-    },
-    {
-      "id": "p618l2dyo5z5",
-      "titulo": "Mazda 3 2006",
-      "version": "1.6 VVT 105 Active 5p",
-      "marca_modelo": "Mazda 3",
-      "descripcion": "Coche Mazda mazda 3 en muy buen estado.\n\n-Color plateado.\n-196.350 km en total.\n-Precio de 4.000€.",
-      "precio": 2500.0,
-      "anio": 2006,
-      "km": 196350,
-      "km_en_miles": false,
-      "combustible": "gasolina",
-      "cambio": "manual",
-      "ciudad": "Manresa",
-      "provincia": "Barcelona",
-      "codigo_postal": "08248",
-      "pais": "ES",
-      "distancia_km": 485,
-      "url": "https://es.wallapop.com/item/mazda-3-2006-1263225655",
-      "foto": "https://cdn.wallapop.com/images/10420/kw/3b/__/c10420p1263225655/i6529818171.jpg?pictureSize=W640",
-      "publicado": "2026-05-16T19:42:05+00:00",
-      "reservado": false,
-      "coste_traslado": 107,
-      "precio_efectivo": 2607.0,
-      "motor_confirmado": true,
-      "avisos": [
-        "lejos: 485 km, traslado aprox. 107 €; pide revisión en un taller de la zona antes de viajar"
-      ],
-      "modelo": "mazda3",
-      "detectado": "2026-12-05T11:08:13+00:00",
-      "ultima_vez_visto": "2026-12-14T13:08:16+00:00",
+      "ultima_vez_visto": "2026-12-18T13:07:47+00:00",
       "alerta_instantanea": false
     },
     {
@@ -533,7 +501,7 @@
       ],
       "modelo": "avensis",
       "detectado": "2026-12-05T07:08:33+00:00",
-      "ultima_vez_visto": "2026-12-18T11:08:52+00:00",
+      "ultima_vez_visto": "2026-12-18T13:08:45+00:00",
       "alerta_instantanea": false
     },
     {
@@ -565,7 +533,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-12-01T21:08:00+00:00",
-      "ultima_vez_visto": "2026-12-18T11:08:15+00:00",
+      "ultima_vez_visto": "2026-12-18T13:08:07+00:00",
       "alerta_instantanea": false
     },
     {
@@ -631,7 +599,7 @@
       ],
       "modelo": "corolla",
       "detectado": "2026-11-28T07:07:39+00:00",
-      "ultima_vez_visto": "2026-12-18T11:07:53+00:00",
+      "ultima_vez_visto": "2026-12-18T13:07:47+00:00",
       "alerta_instantanea": false
     },
     {
@@ -663,7 +631,7 @@
       ],
       "modelo": "corolla",
       "detectado": "2026-11-24T21:07:47+00:00",
-      "ultima_vez_visto": "2026-12-18T11:07:58+00:00",
+      "ultima_vez_visto": "2026-12-18T13:07:53+00:00",
       "alerta_instantanea": false
     },
     {
@@ -727,7 +695,7 @@
       ],
       "modelo": "i30",
       "detectado": "2026-11-20T17:07:21+00:00",
-      "ultima_vez_visto": "2026-12-18T11:07:24+00:00",
+      "ultima_vez_visto": "2026-12-18T13:07:22+00:00",
       "rebajado_desde": 2600.0,
       "alerta_instantanea": false
     },
@@ -792,7 +760,7 @@
       "avisos": [],
       "modelo": "yaris",
       "detectado": "2026-11-09T15:09:30+00:00",
-      "ultima_vez_visto": "2026-12-18T11:09:35+00:00",
+      "ultima_vez_visto": "2026-12-18T13:09:22+00:00",
       "alerta_instantanea": false
     },
     {
@@ -824,7 +792,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-11-08T16:40:46+00:00",
-      "ultima_vez_visto": "2026-12-18T11:08:19+00:00",
+      "ultima_vez_visto": "2026-12-18T13:08:14+00:00",
       "alerta_instantanea": false
     },
     {
