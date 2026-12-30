@@ -1,19 +1,51 @@
 {
   "fuente": "wallapop",
   "generado_por": "raspberry",
-  "ultima_ejecucion": "2026-12-30T15:09:15+00:00",
+  "ultima_ejecucion": "2026-12-30T17:09:40+00:00",
   "estado": "ok",
   "errores": [],
-  "anuncios_revisados": 847,
-  "nuevos_o_rebajados_en_esta_ejecucion": 0,
+  "anuncios_revisados": 846,
+  "nuevos_o_rebajados_en_esta_ejecucion": 2,
   "candidatos": [
+    {
+      "id": "3zl0e83gvqzx",
+      "titulo": "Honda Jazz 2005",
+      "version": "1.4 i-DSI 83 ES Graphite 5p",
+      "marca_modelo": "Honda Jazz",
+      "descripcion": "🌟🌟Un coche ideal tanto para ciudad como para carretera🌟🌟\n✅ Muy cómodo y fácil de conducir.\n✅ Espacioso y sorprendentemente amplio por dentro.\n✅ Consumo reducido.\n🛠️ Le suena la caja de cambios, el vehículo no vibra, al pisar el embrague no suena pero al soltarlo sí, de ahí su bajo precio.\n🚙 Embrague nuevo, excepto la caja de cambios, de mecánica está bien. \n🌳 Etiqueta B, se podría sacar la C🌳\n✅ Perfecto para el día a día.\n✅ Motor Honda, reconocido por su durabilidad.\n🛞 Ruedas en buen estado\n 🔗 Tengo varios repuestos para cambiarle, pastillas de disco de freno de adelante y de atrás, bujías, fi",
+      "precio": 2800.0,
+      "anio": 2005,
+      "km": 138000,
+      "km_en_miles": false,
+      "combustible": "gasolina",
+      "cambio": "manual",
+      "ciudad": "Soria",
+      "provincia": "Soria",
+      "codigo_postal": "42003",
+      "pais": "ES",
+      "distancia_km": 182,
+      "url": "https://es.wallapop.com/item/honda-jazz-2005-1339630245",
+      "foto": "https://cdn.wallapop.com/images/10420/m5/kx/__/c10420p1339630245/i6953527458.jpg?pictureSize=W640",
+      "publicado": "2026-12-30T16:20:15+00:00",
+      "reservado": false,
+      "coste_traslado": 40,
+      "precio_efectivo": 2840.0,
+      "motor_confirmado": true,
+      "avisos": [
+        "lejos: 182 km, traslado aprox. 40 €; pide revisión en un taller de la zona antes de viajar"
+      ],
+      "modelo": "jazz",
+      "detectado": "2026-12-30T17:09:19+00:00",
+      "ultima_vez_visto": "2026-12-30T17:09:19+00:00",
+      "alerta_instantanea": false
+    },
     {
       "id": "nzxrd071xez2",
       "titulo": "Hyundai i30 2008",
       "version": "1.4 109 Confort 5p",
       "marca_modelo": "Hyundai i30",
       "descripcion": "Hyundai i30 1.4 Gasolina 2007 105 CV 149.000 km Se vende Hyundai i30 1.4 gasolina de 105 CV año 2007 cambio manual y 5 puertas coche económico cómodo y práctico ideal tanto para ciudad como para carretera motor con cadena de distribución ITV hasta septiembre de 2027 mantenimiento realizado motor en buen estado sin pérdidas de aceite Bluetooth AUX micrófono manos libres aire acondicionado elevalunas eléctricos cierre centralizado radio CD coche cuidado y listo para circular precio 2.950 € algo negociable en persona solo gente seria",
-      "precio": 2800.0,
+      "precio": 2650.0,
       "anio": 2008,
       "km": 150000,
       "km_en_miles": false,
@@ -29,15 +61,16 @@
       "publicado": "2026-12-29T17:06:01+00:00",
       "reservado": false,
       "coste_traslado": 63,
-      "precio_efectivo": 2863.0,
+      "precio_efectivo": 2713.0,
       "motor_confirmado": false,
       "avisos": [
         "lejos: 285 km, traslado aprox. 63 €; pide revisión en un taller de la zona antes de viajar",
         "motor 1.4 109 Confort 5p: no es el preferido"
       ],
       "modelo": "i30",
-      "detectado": "2026-12-29T19:07:26+00:00",
-      "ultima_vez_visto": "2026-12-30T15:07:21+00:00",
+      "detectado": "2026-12-30T17:07:19+00:00",
+      "ultima_vez_visto": "2026-12-30T17:07:19+00:00",
+      "rebajado_desde": 2800.0,
       "alerta_instantanea": false
     },
     {
@@ -69,7 +102,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-12-29T13:08:09+00:00",
-      "ultima_vez_visto": "2026-12-30T15:07:57+00:00",
+      "ultima_vez_visto": "2026-12-30T17:08:04+00:00",
       "alerta_instantanea": false
     },
     {
@@ -133,7 +166,7 @@
       ],
       "modelo": "i30",
       "detectado": "2026-12-24T11:07:24+00:00",
-      "ultima_vez_visto": "2026-12-30T15:07:21+00:00",
+      "ultima_vez_visto": "2026-12-30T17:07:19+00:00",
       "alerta_instantanea": false
     },
     {
@@ -166,7 +199,7 @@
       ],
       "modelo": "accord",
       "detectado": "2026-12-23T19:08:31+00:00",
-      "ultima_vez_visto": "2026-12-30T15:08:17+00:00",
+      "ultima_vez_visto": "2026-12-30T17:08:31+00:00",
       "rebajado_desde": 2500.0,
       "alerta_instantanea": false
     },
@@ -199,7 +232,7 @@
       ],
       "modelo": "corolla",
       "detectado": "2026-12-22T07:07:44+00:00",
-      "ultima_vez_visto": "2026-12-30T15:07:38+00:00",
+      "ultima_vez_visto": "2026-12-30T17:07:39+00:00",
       "alerta_instantanea": false
     },
     {
@@ -233,7 +266,7 @@
       ],
       "modelo": "accord",
       "detectado": "2026-12-21T21:08:29+00:00",
-      "ultima_vez_visto": "2026-12-30T15:08:13+00:00",
+      "ultima_vez_visto": "2026-12-30T17:08:26+00:00",
       "alerta_instantanea": false
     },
     {
@@ -265,7 +298,7 @@
       ],
       "modelo": "avensis",
       "detectado": "2026-12-20T17:08:44+00:00",
-      "ultima_vez_visto": "2026-12-30T15:08:29+00:00",
+      "ultima_vez_visto": "2026-12-30T17:08:42+00:00",
       "alerta_instantanea": false
     },
     {
@@ -300,7 +333,7 @@
       ],
       "modelo": "corolla",
       "detectado": "2026-12-19T09:07:46+00:00",
-      "ultima_vez_visto": "2026-12-30T15:07:42+00:00",
+      "ultima_vez_visto": "2026-12-30T17:07:44+00:00",
       "rebajado_desde": 2300.0,
       "alerta_instantanea": false
     },
@@ -336,7 +369,7 @@
       ],
       "modelo": "accord",
       "detectado": "2026-12-18T07:08:24+00:00",
-      "ultima_vez_visto": "2026-12-30T15:08:13+00:00",
+      "ultima_vez_visto": "2026-12-30T17:08:26+00:00",
       "alerta_instantanea": false
     },
     {
@@ -369,7 +402,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-12-18T07:08:04+00:00",
-      "ultima_vez_visto": "2026-12-30T15:07:57+00:00",
+      "ultima_vez_visto": "2026-12-30T17:08:04+00:00",
       "alerta_instantanea": false
     },
     {
@@ -401,7 +434,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-12-17T21:08:07+00:00",
-      "ultima_vez_visto": "2026-12-30T15:07:57+00:00",
+      "ultima_vez_visto": "2026-12-30T17:08:08+00:00",
       "alerta_instantanea": false
     },
     {
@@ -409,7 +442,7 @@
       "titulo": "Toyota Avensis 2004",
       "version": "1.8 VVT-i 129 Sol 5p",
       "marca_modelo": "Toyota Avensis",
-      "descripcion": "Se vende Toyota Avensis del año 2004, motor gasolina. Vehículo en muy buen estado, cuidado y totalmente revisado. Mecánica en perfecto funcionamiento, listo para circular y disfrutar sin necesidad de hacerle nada. ITV en vigor hasta el año que viene.\n¡¡Acepto prueva mecanica!!\n\n¡Coche fiable, cómodo y muy bien conservado! Mejor ver y probar.",
+      "descripcion": "Se vende Toyota Avensis del año 2004, motor gasolina. Vehículo en muy buen estado, cuidado y totalmente revisado. Mecánica en perfecto funcionamiento, listo para circular y disfrutar sin necesidad de hacerle nada. ITV en vigor hasta el año que viene.\n\n¡¡Único Propietario!!\n¡¡Acepto prueva mecanica!!\n\n¡Coche fiable, cómodo y muy bien conservado! Mejor ver y probar.",
       "precio": 2900.0,
       "anio": 2004,
       "km": 191500,
@@ -433,7 +466,7 @@
       ],
       "modelo": "avensis",
       "detectado": "2026-12-17T17:08:35+00:00",
-      "ultima_vez_visto": "2026-12-30T15:08:33+00:00",
+      "ultima_vez_visto": "2026-12-30T17:08:49+00:00",
       "alerta_instantanea": false
     },
     {
@@ -467,7 +500,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-12-16T11:08:09+00:00",
-      "ultima_vez_visto": "2026-12-30T15:08:01+00:00",
+      "ultima_vez_visto": "2026-12-30T17:08:08+00:00",
       "alerta_instantanea": false
     },
     {
@@ -499,7 +532,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-12-14T15:08:06+00:00",
-      "ultima_vez_visto": "2026-12-30T15:08:01+00:00",
+      "ultima_vez_visto": "2026-12-30T17:08:08+00:00",
       "alerta_instantanea": false
     },
     {
@@ -529,7 +562,7 @@
       "avisos": [],
       "modelo": "avensis",
       "detectado": "2026-12-09T19:08:35+00:00",
-      "ultima_vez_visto": "2026-12-30T15:08:29+00:00",
+      "ultima_vez_visto": "2026-12-30T17:08:42+00:00",
       "alerta_instantanea": false
     },
     {
@@ -564,7 +597,7 @@
       ],
       "modelo": "ceed",
       "detectado": "2026-12-09T09:07:29+00:00",
-      "ultima_vez_visto": "2026-12-30T15:07:30+00:00",
+      "ultima_vez_visto": "2026-12-30T17:07:28+00:00",
       "alerta_instantanea": false
     },
     {
@@ -599,7 +632,7 @@
       ],
       "modelo": "yaris",
       "detectado": "2026-12-07T19:09:09+00:00",
-      "ultima_vez_visto": "2026-12-30T15:09:06+00:00",
+      "ultima_vez_visto": "2026-12-30T17:09:30+00:00",
       "alerta_instantanea": false
     },
     {
@@ -633,7 +666,7 @@
       ],
       "modelo": "avensis",
       "detectado": "2026-12-05T07:08:33+00:00",
-      "ultima_vez_visto": "2026-12-30T15:08:33+00:00",
+      "ultima_vez_visto": "2026-12-30T17:08:49+00:00",
       "alerta_instantanea": false
     },
     {
@@ -698,7 +731,7 @@
       ],
       "modelo": "corolla",
       "detectado": "2026-11-28T07:07:39+00:00",
-      "ultima_vez_visto": "2026-12-30T15:07:42+00:00",
+      "ultima_vez_visto": "2026-12-30T17:07:51+00:00",
       "alerta_instantanea": false
     },
     {
@@ -730,7 +763,7 @@
       ],
       "modelo": "corolla",
       "detectado": "2026-11-24T21:07:47+00:00",
-      "ultima_vez_visto": "2026-12-30T15:07:45+00:00",
+      "ultima_vez_visto": "2026-12-30T17:07:51+00:00",
       "alerta_instantanea": false
     },
     {
@@ -762,7 +795,7 @@
       ],
       "modelo": "i30",
       "detectado": "2026-11-20T17:07:21+00:00",
-      "ultima_vez_visto": "2026-12-30T15:07:24+00:00",
+      "ultima_vez_visto": "2026-12-30T17:07:24+00:00",
       "rebajado_desde": 2600.0,
       "alerta_instantanea": false
     },
@@ -793,7 +826,7 @@
       "avisos": [],
       "modelo": "yaris",
       "detectado": "2026-11-09T15:09:30+00:00",
-      "ultima_vez_visto": "2026-12-30T15:09:12+00:00",
+      "ultima_vez_visto": "2026-12-30T17:09:37+00:00",
       "alerta_instantanea": false
     },
     {
@@ -825,7 +858,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-11-08T16:40:46+00:00",
-      "ultima_vez_visto": "2026-12-30T15:08:06+00:00",
+      "ultima_vez_visto": "2026-12-30T17:08:14+00:00",
       "alerta_instantanea": false
     }
   ]
