@@ -1,12 +1,42 @@
 {
   "fuente": "wallapop",
   "generado_por": "raspberry",
-  "ultima_ejecucion": "2027-01-01T19:09:39+00:00",
+  "ultima_ejecucion": "2027-01-01T21:09:37+00:00",
   "estado": "ok",
   "errores": [],
-  "anuncios_revisados": 841,
-  "nuevos_o_rebajados_en_esta_ejecucion": 0,
+  "anuncios_revisados": 840,
+  "nuevos_o_rebajados_en_esta_ejecucion": 1,
   "candidatos": [
+    {
+      "id": "ejkp2prevpzx",
+      "titulo": "Mazda 3  1.6 VVT ACTIVE 105.0 CV Gasolina",
+      "version": "1.6 VVT 105 Active 5p",
+      "marca_modelo": "Mazda 3",
+      "descripcion": "Vendo Mazda 3, 1.6 VVT ACTIVE 105.0 CV, - Gasolina 1598cc, de 5 puertas, comprado en 2008. Etiqueta tipo C. \nTiene aproximadamente 192000 kilómetros.\nCuenta con aire acondicionado y calefacción. \nCoche japonés con motor fiable. \nAlgunos desperfectos en la pintura visibles en las fotos. \nEstá listo para conducir.\nLo vendemos por cambio a un coche más moderno.\nBuena relación calidad-precio, disponibilidad para probarlo.",
+      "precio": 2850.0,
+      "anio": 2008,
+      "km": 192000,
+      "km_en_miles": false,
+      "combustible": "gasolina",
+      "cambio": "manual",
+      "ciudad": "Villanueva del Pardillo",
+      "provincia": "Madrid",
+      "codigo_postal": "28229",
+      "pais": "ES",
+      "distancia_km": 24,
+      "url": "https://es.wallapop.com/item/mazda-3-1-6-vvt-active-105-0-cv-gasolina-1340200447",
+      "foto": "https://cdn.wallapop.com/images/10420/m5/x5/__/c10420p1340200447/i6956987477.jpg?pictureSize=W640",
+      "publicado": "2027-01-01T20:10:19+00:00",
+      "reservado": false,
+      "coste_traslado": 0,
+      "precio_efectivo": 2850.0,
+      "motor_confirmado": true,
+      "avisos": [],
+      "modelo": "mazda3",
+      "detectado": "2027-01-01T21:08:08+00:00",
+      "ultima_vez_visto": "2027-01-01T21:08:08+00:00",
+      "alerta_instantanea": false
+    },
     {
       "id": "mznw4g4wv7zn",
       "titulo": "Honda Accord 2006",
@@ -36,7 +66,7 @@
       ],
       "modelo": "accord",
       "detectado": "2027-01-01T15:08:29+00:00",
-      "ultima_vez_visto": "2027-01-01T19:08:31+00:00",
+      "ultima_vez_visto": "2027-01-01T21:08:27+00:00",
       "alerta_instantanea": false
     },
     {
@@ -68,7 +98,7 @@
       ],
       "modelo": "jazz",
       "detectado": "2026-12-30T17:09:19+00:00",
-      "ultima_vez_visto": "2027-01-01T19:09:14+00:00",
+      "ultima_vez_visto": "2027-01-01T21:09:15+00:00",
       "alerta_instantanea": false
     },
     {
@@ -134,7 +164,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-12-29T13:08:09+00:00",
-      "ultima_vez_visto": "2027-01-01T19:08:07+00:00",
+      "ultima_vez_visto": "2027-01-01T21:08:08+00:00",
       "alerta_instantanea": false
     },
     {
@@ -168,7 +198,7 @@
       ],
       "modelo": "i30",
       "detectado": "2026-12-24T11:07:24+00:00",
-      "ultima_vez_visto": "2027-01-01T19:07:27+00:00",
+      "ultima_vez_visto": "2027-01-01T21:07:22+00:00",
       "alerta_instantanea": false
     },
     {
@@ -201,7 +231,7 @@
       ],
       "modelo": "accord",
       "detectado": "2026-12-23T19:08:31+00:00",
-      "ultima_vez_visto": "2027-01-01T19:08:37+00:00",
+      "ultima_vez_visto": "2027-01-01T21:08:33+00:00",
       "rebajado_desde": 2500.0,
       "alerta_instantanea": false
     },
@@ -234,7 +264,7 @@
       ],
       "modelo": "corolla",
       "detectado": "2026-12-22T07:07:44+00:00",
-      "ultima_vez_visto": "2027-01-01T19:07:45+00:00",
+      "ultima_vez_visto": "2027-01-01T21:07:46+00:00",
       "alerta_instantanea": false
     },
     {
@@ -268,7 +298,7 @@
       ],
       "modelo": "accord",
       "detectado": "2026-12-21T21:08:29+00:00",
-      "ultima_vez_visto": "2027-01-01T19:08:31+00:00",
+      "ultima_vez_visto": "2027-01-01T21:08:27+00:00",
       "alerta_instantanea": false
     },
     {
@@ -300,7 +330,7 @@
       ],
       "modelo": "avensis",
       "detectado": "2026-12-20T17:08:44+00:00",
-      "ultima_vez_visto": "2027-01-01T19:08:48+00:00",
+      "ultima_vez_visto": "2027-01-01T21:08:45+00:00",
       "alerta_instantanea": false
     },
     {
@@ -335,7 +365,7 @@
       ],
       "modelo": "corolla",
       "detectado": "2026-12-19T09:07:46+00:00",
-      "ultima_vez_visto": "2027-01-01T19:07:51+00:00",
+      "ultima_vez_visto": "2027-01-01T21:07:51+00:00",
       "rebajado_desde": 2300.0,
       "alerta_instantanea": false
     },
@@ -371,7 +401,7 @@
       ],
       "modelo": "accord",
       "detectado": "2026-12-18T07:08:24+00:00",
-      "ultima_vez_visto": "2027-01-01T19:08:31+00:00",
+      "ultima_vez_visto": "2027-01-01T21:08:27+00:00",
       "alerta_instantanea": false
     },
     {
@@ -404,7 +434,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-12-18T07:08:04+00:00",
-      "ultima_vez_visto": "2027-01-01T19:08:11+00:00",
+      "ultima_vez_visto": "2027-01-01T21:08:15+00:00",
       "alerta_instantanea": false
     },
     {
@@ -436,7 +466,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-12-17T21:08:07+00:00",
-      "ultima_vez_visto": "2027-01-01T19:08:11+00:00",
+      "ultima_vez_visto": "2027-01-01T21:08:15+00:00",
       "alerta_instantanea": false
     },
     {
@@ -468,7 +498,7 @@
       ],
       "modelo": "avensis",
       "detectado": "2026-12-17T17:08:35+00:00",
-      "ultima_vez_visto": "2027-01-01T19:08:53+00:00",
+      "ultima_vez_visto": "2027-01-01T21:08:49+00:00",
       "alerta_instantanea": false
     },
     {
@@ -502,7 +532,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-12-16T11:08:09+00:00",
-      "ultima_vez_visto": "2027-01-01T19:08:11+00:00",
+      "ultima_vez_visto": "2027-01-01T21:08:15+00:00",
       "alerta_instantanea": false
     },
     {
@@ -534,7 +564,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-12-14T15:08:06+00:00",
-      "ultima_vez_visto": "2027-01-01T19:08:11+00:00",
+      "ultima_vez_visto": "2027-01-01T21:08:15+00:00",
       "alerta_instantanea": false
     },
     {
@@ -564,7 +594,7 @@
       "avisos": [],
       "modelo": "avensis",
       "detectado": "2026-12-09T19:08:35+00:00",
-      "ultima_vez_visto": "2027-01-01T19:08:48+00:00",
+      "ultima_vez_visto": "2027-01-01T21:08:45+00:00",
       "alerta_instantanea": false
     },
     {
@@ -599,7 +629,7 @@
       ],
       "modelo": "ceed",
       "detectado": "2026-12-09T09:07:29+00:00",
-      "ultima_vez_visto": "2027-01-01T19:07:34+00:00",
+      "ultima_vez_visto": "2027-01-01T21:07:34+00:00",
       "alerta_instantanea": false
     },
     {
@@ -634,7 +664,7 @@
       ],
       "modelo": "yaris",
       "detectado": "2026-12-07T19:09:09+00:00",
-      "ultima_vez_visto": "2027-01-01T19:09:25+00:00",
+      "ultima_vez_visto": "2027-01-01T21:09:25+00:00",
       "alerta_instantanea": false
     },
     {
@@ -668,39 +698,7 @@
       ],
       "modelo": "avensis",
       "detectado": "2026-12-05T07:08:33+00:00",
-      "ultima_vez_visto": "2027-01-01T19:08:53+00:00",
-      "alerta_instantanea": false
-    },
-    {
-      "id": "w67vmq5dl86x",
-      "titulo": "Mazda 3 2008 1.6 105cv",
-      "version": "1.6 VVT 105 Active+ 4p",
-      "marca_modelo": "Mazda 3",
-      "descripcion": "Mazda 3 del 2008, moto 1.6 de gasolina de 105cv. Único propietario de mecánico, ha pasado la ITV en agosto de este año, en perfectas condiciones está. Defectos exteriores en el capó y el techo por el sol. Precio negociable.",
-      "precio": 2800.0,
-      "anio": 2008,
-      "km": 165353,
-      "km_en_miles": false,
-      "combustible": "gasolina",
-      "cambio": "manual",
-      "ciudad": "La Rinconada",
-      "provincia": "Sevilla",
-      "codigo_postal": "41309",
-      "pais": "ES",
-      "distancia_km": 380,
-      "url": "https://es.wallapop.com/item/mazda-3-2008-1-6-105cv-1329649104",
-      "foto": "https://cdn.wallapop.com/images/10420/lz/mz/__/c10420p1329649104/i6895922762.jpg?pictureSize=W640",
-      "publicado": "2026-11-30T09:23:13+00:00",
-      "reservado": false,
-      "coste_traslado": 84,
-      "precio_efectivo": 2884.0,
-      "motor_confirmado": true,
-      "avisos": [
-        "lejos: 380 km, traslado aprox. 84 €; pide revisión en un taller de la zona antes de viajar"
-      ],
-      "modelo": "mazda3",
-      "detectado": "2026-12-01T21:08:00+00:00",
-      "ultima_vez_visto": "2026-12-28T21:08:15+00:00",
+      "ultima_vez_visto": "2027-01-01T21:08:49+00:00",
       "alerta_instantanea": false
     },
     {
@@ -733,7 +731,7 @@
       ],
       "modelo": "corolla",
       "detectado": "2026-11-28T07:07:39+00:00",
-      "ultima_vez_visto": "2027-01-01T19:07:51+00:00",
+      "ultima_vez_visto": "2027-01-01T21:07:51+00:00",
       "alerta_instantanea": false
     },
     {
@@ -765,12 +763,12 @@
       ],
       "modelo": "corolla",
       "detectado": "2026-11-24T21:07:47+00:00",
-      "ultima_vez_visto": "2027-01-01T19:07:55+00:00",
+      "ultima_vez_visto": "2027-01-01T21:07:55+00:00",
       "alerta_instantanea": false
     },
     {
       "id": "36e5menxgq6d",
-      "titulo": "Hyundai i30 2009",
+      "titulo": "Hyundai i30 2009. SE ACEPTA CAMBIO POR OTRO COCHE",
       "version": "1.4 109 Classic 5p",
       "marca_modelo": "Hyundai i30",
       "descripcion": "NO MARENTES / GENTE INTERESADA  PRECIO NEGOCIABLE\nCoche en buen estado ITV hasta 2027\nAceite y filtros cambiados hace poco\nSin fallos lo único que  habría que cambiar el sensor de DETONACIÓN (GASES)\nDe chapa y pintura algún rocecillo y en los marcos de las puertas traseras tiene algo de oxido por aberse olvidado las ventanillas abiertas.\nSE PUEDE VER Y PROBAR",
@@ -797,7 +795,7 @@
       ],
       "modelo": "i30",
       "detectado": "2026-11-20T17:07:21+00:00",
-      "ultima_vez_visto": "2027-01-01T19:07:30+00:00",
+      "ultima_vez_visto": "2027-01-01T21:07:27+00:00",
       "rebajado_desde": 2600.0,
       "alerta_instantanea": false
     },
@@ -828,7 +826,7 @@
       "avisos": [],
       "modelo": "yaris",
       "detectado": "2026-11-09T15:09:30+00:00",
-      "ultima_vez_visto": "2027-01-01T19:09:32+00:00",
+      "ultima_vez_visto": "2027-01-01T21:09:31+00:00",
       "alerta_instantanea": false
     },
     {
@@ -860,7 +858,7 @@
       ],
       "modelo": "mazda3",
       "detectado": "2026-11-08T16:40:46+00:00",
-      "ultima_vez_visto": "2027-01-01T19:08:17+00:00",
+      "ultima_vez_visto": "2027-01-01T21:08:19+00:00",
       "alerta_instantanea": false
     }
   ]
